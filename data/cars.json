@@ -3724,13 +3724,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-01",
       "provenance": {
         "price": {
           "label": "Peugeot E-208 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
           "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-10-25",
+          "source_date": "2026-12-01",
           "kind": "retail-api"
         },
         "consumption": {
@@ -3755,7 +3755,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 179990,
+      "price": 189990,
       "battery": 50.0,
       "range": 362,
       "consumption": 15.4,
@@ -4125,13 +4125,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-01",
       "provenance": {
         "price": {
           "label": "Peugeot E-2008 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
           "primary_url": "https://www.peugeot.dk/modeller/2008.html",
-          "source_date": "2026-11-05",
+          "source_date": "2026-12-01",
           "kind": "retail-api"
         },
         "consumption": {
@@ -4156,7 +4156,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 214990,
+      "price": 219990,
       "battery": 50.0,
       "range": 331,
       "consumption": 15.9,
@@ -7072,6 +7072,56 @@
       "source_ids": [
         "https://bil-portalen.dk/bil/dacia/spring-2026|Spring Journey (60 kW, 27,5 kWh LFP)"
       ]
+    },
+    {
+      "slug": "peugeot-e-2008-gt-limited-el-156-54-kwh-0d770eac",
+      "brand": "Peugeot",
+      "model": "E-2008 GT Limited EL 156 / 54 kWh",
+      "status": "active",
+      "origin": "automatic",
+      "discovered": "2026-12-01",
+      "indexable": true,
+      "modified": "2026-12-01",
+      "provenance": {
+        "price": {
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2026-12-01",
+          "kind": "retail-api"
+        },
+        "consumption": {
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2026-12-01",
+          "kind": "retail-api"
+        },
+        "range": {
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2026-12-01",
+          "kind": "retail-api"
+        },
+        "battery": {
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2026-12-01",
+          "kind": "retail-api"
+        }
+      },
+      "price": 249990,
+      "battery": 54.0,
+      "range": 401,
+      "consumption": 15.4,
+      "charging": null,
+      "model_family": "Peugeot E-2008",
+      "source_ids": [
+        "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail|GT Limited|EL 156 / 54 kWh"
+      ],
+      "price_note": "Vejledende pris. Udstyr og eventuelle kampagnevilkår fremgår af producentens prisliste."
     }
   ]
 }

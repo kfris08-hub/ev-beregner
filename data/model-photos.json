@@ -7179,6 +7179,35 @@
       "status": "missing",
       "reviewed": false,
       "reason": "Nyt modelnavn fra dokumenteret datakilde; intet kontrolleret foto tilgængeligt."
+    },
+    "peugeot-e-2008-gt-limited-el-156-54-kwh-0d770eac": {
+      "label": "Peugeot E-2008 GT Limited EL 156 / 54 kWh",
+      "identity": "Peugeot e-2008",
+      "status": "verified",
+      "reviewed": true,
+      "file": "File:Peugeot e-2008 GT (ZAA-P24ZK01) front.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Peugeot_e-2008_GT_%28ZAA-P24ZK01%29_front.jpg/1280px-Peugeot_e-2008_GT_%28ZAA-P24ZK01%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Peugeot_e-2008_GT_%28ZAA-P24ZK01%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Peugeot_e-2008_GT_(ZAA-P24ZK01)_front.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Own work",
+      "attribution": "",
+      "description": "ZAA-P24ZK01型プジョー・e-2008 GTをフロントから撮影。",
+      "original_width": 2560,
+      "original_height": 1920,
+      "checked_at": "2026-10-24",
+      "modifications": "Nedskaleret og konverteret til WebP; ingen beskæring.",
+      "src": "/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 219166,
+      "sha256": "403058f873f6b25edece420dbc032c6cf6cd5a6735d160ee8cdc5dfb9278dbe4",
+      "reviewed_at": "2026-10-24",
+      "shared_from": "peugeot-e-2008-e-2008-vision",
+      "matched_family": "Peugeot E-2008",
+      "caption": "Modelbillede. Udstyr, farve og fælge kan afvige fra den valgte variant."
     }
   }
 }

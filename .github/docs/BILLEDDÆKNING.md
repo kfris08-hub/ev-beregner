@@ -1,6 +1,6 @@
 # Billeddækning
 
-261 af 284 aktive modelsider har et fast, lokalt modelbillede med kilde, fotograf og licens.
+262 af 285 aktive modelsider har et fast, lokalt modelbillede med kilde, fotograf og licens.
 
 Billederne viser modellen. Udstyrsvariant, fælge og farve kan afvige; det er angivet ved billederne. Ingen billeder vælges ved automatisk søgning i besøgendes browser.
 

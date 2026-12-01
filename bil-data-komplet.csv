@@ -182,7 +182,7 @@ Polestar;5 Dual Motor;1150000;112;670;19.5;350
 Mercedes-Benz;EQS 580 4MATIC;1159000;118;650;21.0;200
 Alfa Romeo;Junior Speciale EL 156;249990;54.0;409;15.2;
 Alfa Romeo;Junior Veloce EL 280;324990;54.0;344;19.0;
-Peugeot;E-208 Style EL 136 / 50 kWh;179990;50.0;362;15.4;
+Peugeot;E-208 Style EL 136 / 50 kWh;189990;50.0;362;15.4;
 Peugeot;E-208 Allure EL 156 / 54 kWh;199990;54.0;432;14.1;
 Peugeot;E-208 GT EL 156 / 54 kWh;224990;54.0;400;14.4;
 Peugeot;E-208 GT Pack EL 156 / 54 kWh;219990;54.0;421;14.5;
@@ -190,7 +190,7 @@ Peugeot;E-208 Prestige EL 156 / 54 kWh;189990;54.0;432;14.1;
 Peugeot;E-208 GTi EL 281 / 54 kWh;299990;54.0;353;17.0;
 Peugeot;E-2008 GT EL 156 / 54 kWh;234990;54.0;401;15.4;
 Peugeot;E-2008 GT SKY EL 156 / 54 kWh;244990;54.0;403;15.9;
-Peugeot;E-2008 Style EL 136 / 50 kWh;214990;50.0;331;15.9;
+Peugeot;E-2008 Style EL 136 / 50 kWh;219990;50.0;331;15.9;
 Audi;A2 e-tron 125 kW;279990;;;;
 Audi;A6 Avant e-tron S line plus 210 kW (286 hk);534990;;;;
 Audi;A6 Sportback e-tron S line plus 210 kW (286 hk);519990;;;;
@@ -283,3 +283,4 @@ Peugeot;E-5008 Vision EL 210;314990;73.0;500;17.8;
 Peugeot;E-5008 GT Pack EL 210;379990;73.0;492;18.1;
 Peugeot;E-5008 GT Limited EL 210;359990;73.0;497;17.9;
 Dacia;Spring Journey (60 kW, 27,5 kWh LFP);145990;;;;
+Peugeot;E-2008 GT Limited EL 156 / 54 kWh;249990;54.0;401;15.4;
