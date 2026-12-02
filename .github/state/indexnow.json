@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-12-01",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-11-30",
+      "lastmod": "2026-12-01",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -1107,7 +1107,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-208-style-el-136-50-kwh-a5afbfc4/": {
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-12-01",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-208-e-208-vision-05c7d449106b.webp"
       ]
@@ -1155,7 +1155,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-2008-style-el-136-50-kwh-ab81ad96/": {
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-12-01",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp"
       ]
@@ -1208,6 +1208,12 @@
         "https://www.evberegn.dk/assets/cars/peugeot-e-5008-e-5008-allure-34950359a4dd.webp"
       ]
     },
+    "https://www.evberegn.dk/elbil/peugeot-e-2008-gt-limited-el-156-54-kwh-0d770eac/": {
+      "lastmod": "2026-12-01",
+      "images": [
+        "https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp"
+      ]
+    },
     "https://www.evberegn.dk/beregnere/ladepris/": {
       "lastmod": "2026-11-20",
       "images": []
@@ -1258,8 +1264,8 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-11-30T17:22:49.599787+00:00",
-    "submitted": 1,
+    "checked_at": "2026-12-02T00:16:22.983468+00:00",
+    "submitted": 5,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
     "google_submission": false
