@@ -3775,13 +3775,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-03",
       "provenance": {
         "price": {
           "label": "Peugeot E-208 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
           "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-10-25",
+          "source_date": "2026-12-03",
           "kind": "retail-api"
         },
         "consumption": {
@@ -3806,7 +3806,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 199990,
+      "price": 204990,
       "battery": 54.0,
       "range": 432,
       "consumption": 14.1,
@@ -3825,13 +3825,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-03",
       "provenance": {
         "price": {
           "label": "Peugeot E-208 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
           "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-10-25",
+          "source_date": "2026-12-03",
           "kind": "retail-api"
         },
         "consumption": {
@@ -3856,7 +3856,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 224990,
+      "price": 229990,
       "battery": 54.0,
       "range": 400,
       "consumption": 14.4,
