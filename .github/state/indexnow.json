@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-03",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-03",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -1113,13 +1113,13 @@
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-208-allure-el-156-54-kwh-69e95618/": {
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-12-03",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-208-e-208-vision-05c7d449106b.webp"
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-208-gt-el-156-54-kwh-e3218d76/": {
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-12-03",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-208-e-208-vision-05c7d449106b.webp"
       ]
@@ -1264,8 +1264,8 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-12-02T00:16:22.983468+00:00",
-    "submitted": 5,
+    "checked_at": "2026-12-03T05:32:16.875914+00:00",
+    "submitted": 4,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
     "google_submission": false
