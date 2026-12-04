@@ -1,8 +1,5 @@
 {
-  "updated_models": [
-    "peugeot-e-208-allure-el-156-54-kwh-69e95618",
-    "peugeot-e-208-gt-el-156-54-kwh-e3218d76"
-  ],
+  "updated_models": [],
   "new_models": [],
   "unmatched_existing_variants": [
     {
@@ -312,7 +309,7 @@
     }
   ],
   "quarantine": [],
-  "checked_at": "2026-12-03T03:04:50.117504+00:00",
+  "checked_at": "2026-12-04T04:47:12.871803+00:00",
   "sources": [
     {
       "id": "retail-Junior",
