@@ -4025,13 +4025,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-05",
       "provenance": {
         "price": {
           "label": "Peugeot E-2008 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
           "primary_url": "https://www.peugeot.dk/modeller/2008.html",
-          "source_date": "2026-11-05",
+          "source_date": "2026-12-05",
           "kind": "retail-api"
         },
         "consumption": {
@@ -4056,7 +4056,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 234990,
+      "price": 239990,
       "battery": 54.0,
       "range": 401,
       "consumption": 15.4,
