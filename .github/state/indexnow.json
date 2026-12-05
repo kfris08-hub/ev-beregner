@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-05",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-05",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -1143,7 +1143,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-2008-gt-el-156-54-kwh-59333caf/": {
-      "lastmod": "2026-11-08",
+      "lastmod": "2026-12-05",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp"
       ]
@@ -1264,8 +1264,8 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-12-03T05:32:16.875914+00:00",
-    "submitted": 4,
+    "checked_at": "2026-12-05T14:40:46.840152+00:00",
+    "submitted": 3,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
     "google_submission": false
