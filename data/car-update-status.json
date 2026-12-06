@@ -1,7 +1,5 @@
 {
-  "updated_models": [
-    "peugeot-e-2008-gt-el-156-54-kwh-59333caf"
-  ],
+  "updated_models": [],
   "new_models": [],
   "unmatched_existing_variants": [
     {
@@ -311,7 +309,7 @@
     }
   ],
   "quarantine": [],
-  "checked_at": "2026-12-05T12:34:55.506582+00:00",
+  "checked_at": "2026-12-06T12:34:50.318409+00:00",
   "sources": [
     {
       "id": "retail-Junior",
