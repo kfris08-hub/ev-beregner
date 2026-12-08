@@ -7,7 +7,7 @@ Elveon Motors;Min-E Sedan;;;;;
 Maxus;eDeliver 3 Standard Range 52 kWh;124900;52;238;23.6;60
 Citroën;ë-C3 You!;154990;30;204;15.0;30
 Renault;Twingo Electric Evolution 27,5 kWh;146990;27.5;263;10.5;50
-BYD;Dolphin Surf Active;149995;30;220;15.5;65
+BYD;Dolphin Surf Active;151995;30;220;15.5;65
 Smart;EQ ForTwo Premium;169900;17.6;132;16.0;22
 Peugeot;208 e-208 Vision;169990;50.0;362;15.4;100
 Hyundai;INSTER Standard Range Essential;174995;42;327;14.3;85
@@ -82,7 +82,7 @@ Kia;EV5 Standard Range Access;299999;58;366;17.0;150
 MG;S6 EV Luxury Long Range RWD;299999;77;530;16.5;144
 Tesla;Model Y Standard RWD;304990;60;534;15.5;250
 Peugeot;e-308 e-308 Allure;304990;54;416;15.6;100
-Skoda;Enyaq 60 Selection;305095;59;437;15.4;165
+Skoda;Enyaq 60 Selection;309995;59;437;15.4;165
 GWM;ORA 03 Standard 57 kWh;305500;57.7;400;16.7;67
 Renault;Scenic E-Tech Evolution 60 kWh;309990;60;430;16.3;130
 Smart;#3 Premium;309990;62;455;16.5;150
@@ -167,12 +167,12 @@ Polestar;3 Rear motor;675000;111;706;17.6;250
 Genesis;G80 Electrified Standard AWD;690000;82.5;520;19.0;240
 NIO;EL6 Long Range AWD;699900;90;529;20.0;240
 Hyundai;IONIQ 5 N Standard;699990;84;448;21.2;350
-Porsche;Macan Electric Macan;729900;95;641;17.9;270
+Porsche;Macan Electric Macan;730900;95;641;17.9;270
 BMW;iX xDrive60;750000;109.1;701;18.0;195
 Volvo;EX90 Twin Motor AWD;879900;107;614;20.5;250
 BMW;iX M70 M70 xDrive;899990;108.9;600;21.0;195
 BMW;i7 xDrive40;899990;101.7;625;18.4;195
-Porsche;Taycan Taycan;999900;89;678;16.7;320
+Porsche;Taycan Taycan;929900;89;678;16.7;320
 Audi;e-tron GT quattro Pro;1189990;97;622;18.0;320
 Porsche;Cayenne Electric Cayenne E4;1069900;108;642;20.0;390
 Tesla;Model S Long Range AWD;1090000;100;634;18.0;250
@@ -201,12 +201,12 @@ Audi;RS e-tron GT performance Pro 550 kW (748 hk);1537990;;;;
 Audi;S e-tron GT Pro 435 kW (591 hk);1117990;;;;
 Audi;S6 Avant e-tron quattro 370 kW (503 hk);954990;;;;
 Audi;SQ6 e-tron quattro 360 kW (490 hk);764990;;;;
-BMW;i3 (Neue Klasse) i3 40 xDrive Active;490153;;;;
+BMW;i3 (Neue Klasse) i3 40 xDrive Active;449900;;;;
 BMW;i5 M60 xDrive Fully Charged;1039900;;;;
 BMW;i5 Sedan i5 eDrive40 M Sport;544900;;;;
 BMW;iX3 (Neue Klasse) iX3 40 Active;519900;;;;
-BMW;iX4 40 xDrive M Sport;672903;;;;
-BMW;iX5 60 xDrive Active;973903;;;;
+BMW;iX4 40 xDrive M Sport;619900;;;;
+BMW;iX5 60 xDrive Active;899900;;;;
 Citroën;ë-Berlingo VTR Sport XL 136 EL (52 kWh, 7 sæder);309990;;;;
 Citroën;ë-SpaceTourer Business 75 kWh 136 EL (9 sæder);464990;;;;
 DS Automobiles;N°8 Pallas 74 kWh 230 (FWD);415000;;;;
@@ -217,7 +217,7 @@ Ford;E-Tourneo Custom Titanium RWD kort (L1);359995;;;;
 Ford;Mustang Mach-E GT AWD Extended Range (91 kWh);474990;;;;
 GAC;AION UT City (44 kWh LFP);159990;;;;
 Hongqi;EHS7 Premium 344 hk 2WD (81,6 kWh);369990;;;;
-Hyundai;IONIQ 3 Standard Range 42,2 kWh 147 hk Select;209995;;;;
+Hyundai;IONIQ 3 Standard Range 42,2 kWh 147 hk Select;199995;;;;
 JAC;E30X Green City 40 (41 kWh LFP);174995;;;;
 Kia;EV4 Fastback Prestige Long Range (81,4 kWh, FWD);329999;;;;
 Kia;EV6 GT Long Range Performance (84 kWh, AWD);474999;;;;
@@ -241,7 +241,7 @@ Mercedes-Benz;EQS 450+;995000;;;;
 Mercedes-Benz;EQS SUV 450+;1139300;;;;
 Mercedes-Benz;G 580 med EQ-teknologi G 580 Electric AMG Edition;1595000;;;;
 Mercedes-Benz;GLA (elektrisk) GLA 200 electric;385900;;;;
-Mercedes-Benz;GLB (elektrisk) GLB 200;399900;;;;
+Mercedes-Benz;GLB (elektrisk) GLB 200;403853;;;;
 Mercedes-Benz;GLC (elektrisk) GLC 250 electric;522900;;;;
 MG;MG4 EV Ny MG4 EV Premium Long Range (64 kWh LFP);219999;;;;
 MG;MG4 EV Urban Comfort Standard Range (42,8 kWh LFP);174999;;;;
@@ -253,19 +253,19 @@ Opel;Corsa Electric City 136 hk (50 kWh);239990;;;;
 Opel;Zafira-e Shuttle 75 kWh 136 hk (9 sæder);409990;;;;
 Polestar;4 coupé Single motor (Rear motor);465000;;;;
 Polestar;4 SUV Rear motor;465000;;;;
-Porsche;Cayenne Turbo Electric;1954900;;;;
-Porsche;Taycan Cross Turismo Taycan 4 Cross Turismo;1139900;;;;
-Porsche;Taycan Sport Turismo;1009900;;;;
-Porsche;Taycan Turbo GT;2974900;;;;
-Porsche;Taycan Turbo S;2509900;;;;
+Porsche;Cayenne Turbo Electric;1825900;;;;
+Porsche;Taycan Cross Turismo Taycan 4 Cross Turismo;1059900;;;;
+Porsche;Taycan Sport Turismo;939900;;;;
+Porsche;Taycan Turbo GT;2759900;;;;
+Porsche;Taycan Turbo S;2309900;;;;
 Land Rover;Range Rover Electric SE (SWB) EV 450 hk AWD;1754900;;;;
 Land Rover;Range Rover Sport Electric Dynamic SE EV 450 hk AWD;1234900;;;;
 Renault;4 E-Tech electric Evolution (40 kWh);199990;;;;
 Renault;5 E-Tech electric Evolution 40 kWh 120 hk;189990;;;;
 Renault;Scenic E-Tech electric Techno 87 kWh 220 hk;299990;;;;
 Renault;Twingo E-Tech electric Evolution 27,5 kWh 80 hk;146990;;;;
-Skoda;Elroq RS 4x4 250 kW (340 hk);403895;;;;
-Skoda;Enyaq Coupé RS 4x4 250 kW (340 hk);479595;;;;
+Skoda;Elroq RS 4x4 250 kW (340 hk);403995;;;;
+Skoda;Enyaq Coupé RS 4x4 250 kW (340 hk);484995;;;;
 Skoda;Epiq 35 Essence 85 kW (116 hk);189995;;;;
 Skoda;Peaq 60 Selection 150 kW (204 hk);340095;;;;
 Subaru;Uncharted Adventure FWD (57,7 kWh);289900;;;;
@@ -273,9 +273,9 @@ Tesla;Model 3 Highland 2026 Model 3 Baghjulstræk;269990;;;;
 Tesla;Model Y (2026 Facelift) Model Y Baghjulstræk;304990;;;;
 Toyota;Proace Verso Electric Combi Long 75 kWh 136 hk, 9 personer;464900;;;;
 Volkswagen;ID. Tiguan Trend 190 hk (58 kWh);299995;;;;
-Volkswagen;ID.3 Neo Trend 170 hk (50 kWh);249995;;;;
-Volkswagen;ID.7 GTX Max 340 hk 4MOTION (86 kWh);549995;;;;
-Volvo;ES90 Single Motor Ultra;670860;;;;
+Volkswagen;ID.3 Neo Trend 170 hk (50 kWh);249895;;;;
+Volkswagen;ID.7 GTX Max 340 hk 4MOTION (86 kWh);599995;;;;
+Volvo;ES90 Single Motor Ultra;618972;;;;
 XPENG;G9L RWD Long Range Ultra (7 sæder);639995;;;;
 Peugeot;E-3008 GT EL 210;304990;73.0;519;17.1;
 Peugeot;E-3008 GT Pack EL 210;314990;73.0;519;17.1;

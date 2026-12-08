@@ -138,7 +138,7 @@
     {
       "brand": "BYD",
       "model": "Dolphin Surf Active",
-      "price": 149995,
+      "price": 151995,
       "battery": 30,
       "range": 220,
       "consumption": 15.5,
@@ -146,14 +146,14 @@
       "slug": "byd-dolphin-surf-active",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/byd/dolphin-surf-2026",
           "primary_url": "https://www.bydauto.dk/modeller/byd-dolphin-surf/pris-og-detaljer",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -238,14 +238,14 @@
       "slug": "hyundai-inster-standard-range-essential",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/hyundai/inster-2026",
           "primary_url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/inster/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -297,14 +297,14 @@
       "slug": "kia-ev2-standard-range-access",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/kia/ev2-2026",
           "primary_url": "https://api.kiaonline.dk/dokumenter/ev2-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -400,14 +400,14 @@
       "slug": "volkswagen-id-polo-trend",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id-polo",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id-polo/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -429,14 +429,14 @@
       "slug": "opel-frontera-electric-edition",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/opel/frontera-electric",
-          "primary_url": "https://www.opel.dk/tools/prislister/frontera-electric-priser-specifikationer.html",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.opel.dk/modeller/frontera/oversigt-frontera-electric.html",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -502,14 +502,14 @@
       "slug": "citroen-e-c3-aircross-you",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/citroen/c3-aircross-2026",
-          "primary_url": "https://www.citroen.dk/information/prislister/e-c3-aircross-priser_specs.html",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.citroen.dk/modeller/e-c3-aircross.html",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -669,14 +669,14 @@
       "slug": "byd-dolphin-comfort",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/byd/dolphin-2026",
           "primary_url": "https://www.bydauto.dk/modeller/byd-dolphin/pris-og-detaljer",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -788,14 +788,14 @@
       "slug": "opel-mokka-electric-base",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/opel/mokka-electric",
           "primary_url": "https://www.opel.dk/modeller/mokka-modeller/mokka-e/oversigt.html",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -876,14 +876,14 @@
       "slug": "toyota-urban-cruiser-active",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/toyota/urban-cruiser-2026",
           "primary_url": "https://modelinformation.toyota.dk/Toyota/specs/Prislister/urban-cruiser/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -905,15 +905,17 @@
       "slug": "alfa-romeo-junior-core",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
-          "label": "Alfa Romeo Junior · dansk prisliste",
-          "url": "https://pricelists-api.cars4ever.eu/api/models/Junior/retail",
+          "label": "Bil-Portalen (bil-portalen.dk)",
+          "url": "https://bil-portalen.dk/bil/alfa-romeo/junior-elettrica",
           "primary_url": "https://www.alfaromeo.dk/modeller/junior-elettrica",
-          "source_date": "2026-10-25",
-          "kind": "retail-api"
+          "source_date": "2026-12-08",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "kind": "licensed-feed"
         },
         "consumption": {
           "label": "Alfa Romeo Junior · dansk prisliste",
@@ -955,7 +957,7 @@
       "slug": "xpeng-l03-standard-range-rwd",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "consumption": {
@@ -968,7 +970,7 @@
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/xpeng/l03",
           "primary_url": "https://store.xpeng.com/dk/configurator/L03",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1020,14 +1022,14 @@
       "slug": "nissan-leaf-2026-engage-52-kwh",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/nissan/leaf-2026",
           "primary_url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/dk/brochures/cpls/DEN_LEAF_Kundeprisliste.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1094,14 +1096,14 @@
       "slug": "kia-ev3-standard-range-access",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/kia/ev3-2026",
           "primary_url": "https://api.kiaonline.dk/dokumenter/ev3-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1241,14 +1243,14 @@
       "slug": "kia-ev4-standard-range-access",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/kia/ev4-2026",
           "primary_url": "https://api.kiaonline.dk/dokumenter/ev4-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1329,14 +1331,14 @@
       "slug": "hyundai-ioniq-6-standard-range-rwd-essential",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/hyundai/ioniq-6",
           "primary_url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-6-2026/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1358,14 +1360,14 @@
       "slug": "hyundai-ioniq-5-standard-range-rwd-essential",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/hyundai/ioniq-5-2026",
           "primary_url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-5-my2025/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1387,14 +1389,14 @@
       "slug": "byd-seal-u-comfort",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/byd/seal-u-2026",
           "primary_url": "https://www.bydauto.dk/modeller/byd-seal-u/pris-og-detaljer",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1416,7 +1418,7 @@
       "slug": "byd-atto-3-evo-design",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "consumption": {
@@ -1429,7 +1431,7 @@
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/byd/atto-3",
           "primary_url": "https://www.bydauto.dk/modeller/byd-atto-3/pris-og-detaljer",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1511,14 +1513,14 @@
       "slug": "nissan-ariya-2026-engage-plus-63-kwh",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/nissan/ariya-2026",
           "primary_url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/dk/brochures/cpls/ARIYA_Prisliste.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1570,14 +1572,14 @@
       "slug": "toyota-c-hr-active-fwd",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/toyota/c-hr-plus",
           "primary_url": "https://modelinformation.toyota.dk/Toyota/specs/Prislister/toyota-c-hr/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1659,7 +1661,7 @@
       "slug": "xpeng-g6-standard-range-rwd",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "battery": {
@@ -1690,7 +1692,7 @@
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/xpeng/g6-2026",
           "primary_url": "https://store.xpeng.com/dk/configurator/NEW_G6",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1780,7 +1782,7 @@
     {
       "brand": "Skoda",
       "model": "Enyaq 60 Selection",
-      "price": 305095,
+      "price": 309995,
       "battery": 59,
       "range": 437,
       "consumption": 15.4,
@@ -1788,14 +1790,14 @@
       "slug": "skoda-enyaq-60-selection",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/enyaq-2026-facelift",
           "primary_url": "https://ww4.skoda.dk/prislister/enyaq/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1981,14 +1983,14 @@
       "slug": "mazda-cx-6e-takumi",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mazda/cx-6e",
-          "primary_url": "https://media-assets.mazda.eu/raw/upload//mazdadk/globalassets/mmdk/2026-prislister/juli/mazda-cx-6e-priser-og-udstyr-september-update.pdf?rnd=4a7b3b",
-          "source_date": "2026-10-08",
+          "primary_url": "https://media-assets.mazda.eu/raw/upload//mazdadk/globalassets/mmdk/2026-prislister/juli/mazda-cx-6e-priser-og-udstyr-september-update.pdf?rnd=4ad60d",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2208,14 +2210,14 @@
       "slug": "xpeng-p7-long-range-rwd",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/xpeng/p7-plus",
           "primary_url": "https://store.xpeng.com/dk/configurator/P7%2B",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2296,14 +2298,14 @@
       "slug": "bmw-ix1-edrive20-m-sport",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/bmw/ix1-2026",
           "primary_url": "https://kampagner.bmwservicepris.dk/bmw-kampagnepriser/?_serie=bmw-elbiler&_model=bmw-ix1",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2355,14 +2357,14 @@
       "slug": "volkswagen-id-7-pure",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id7-pro-s",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id7/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2563,14 +2565,14 @@
       "slug": "mercedes-benz-eqa-250-amg-edition",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/eqa-2026",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/01_2026/standard/EQA%20EQB%20FL%20%28MY806%2B056%29%20prisliste%2001.01.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2592,14 +2594,14 @@
       "slug": "mercedes-benz-eqb-eqb-250-amg-edition",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/eqb",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/01_2026/standard/EQA%20EQB%20FL%20%28MY806%2B056%29%20prisliste%2001.01.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2815,14 +2817,14 @@
       "slug": "lexus-es-350e-executive",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/lexus/es-2026",
-          "primary_url": "https://www.lexus.dk/content/dam/lexus/nmsc/denmark/documents/1sep2026-ES-PrislisteOGPrivatleasing.pdf",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.lexus.dk/content/dam/lexus/nmsc/denmark/documents/ES-PrislisteOGPrivatleasing_1126.pdf",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2859,14 +2861,14 @@
       "slug": "polestar-2-long-range-single-motor-rwd",
       "status": "active",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-2",
           "primary_url": "https://www.polestar.com/dk/polestar-2/specifications/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2903,14 +2905,14 @@
       "slug": "xpeng-g9-standard-range-rwd",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/xpeng/g9",
           "primary_url": "https://store.xpeng.com/dk/configurator/NEW_G9",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3021,14 +3023,14 @@
       "slug": "audi-q6-e-tron-e-tron-s-line-plus",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/q6-e-tron-2026",
           "primary_url": "https://ww4.audi.dk/priser/q6-e-tron/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3110,14 +3112,14 @@
       "slug": "bmw-i5-touring-edrive40-m-sport",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/bmw/i5-touring-2026",
           "primary_url": "https://kampagner.bmwservicepris.dk/bmw-kampagnepriser/?_serie=bmw-elbiler&_model=bmw-i5-touring",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3303,14 +3305,14 @@
       "slug": "polestar-3-rear-motor",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-3-2026",
           "primary_url": "https://www.polestar.com/dk/polestar-3/specifications/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3369,7 +3371,7 @@
     {
       "brand": "Porsche",
       "model": "Macan Electric Macan",
-      "price": 729900,
+      "price": 730900,
       "battery": 95,
       "range": 641,
       "consumption": 17.9,
@@ -3377,14 +3379,14 @@
       "slug": "porsche-macan-electric-macan",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/porsche/macan-electric",
-          "primary_url": "https://configurator.porsche.com/da-DK/",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.porsche.com/da-DK/models/",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3458,7 +3460,7 @@
     {
       "brand": "Porsche",
       "model": "Taycan Taycan",
-      "price": 999900,
+      "price": 929900,
       "battery": 89,
       "range": 678,
       "consumption": 16.7,
@@ -3466,14 +3468,14 @@
       "slug": "porsche-taycan-taycan",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/porsche/taycan",
-          "primary_url": "https://configurator.porsche.com/da-DK/",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.porsche.com/da-DK/models/",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3495,14 +3497,14 @@
       "slug": "audi-e-tron-gt-quattro-pro",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/e-tron-gt",
           "primary_url": "https://ww4.audi.dk/priser/e-tron-gt-quattro/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3584,14 +3586,14 @@
       "slug": "polestar-5-dual-motor",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-5-2026",
           "primary_url": "https://www.polestar.com/dk/polestar-5/specifications/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4176,13 +4178,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": false,
-      "modified": "2026-10-25",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/a2-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/a2-e-tron/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4206,13 +4208,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/a6-e-tron-2026",
           "primary_url": "https://ww4.audi.dk/priser/a6-avant-e-tron/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4236,13 +4238,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/a6-sportback-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/a6-sportback-e-tron/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4266,13 +4268,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/q4-sportback-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/q4-sportback-e-tron/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4297,13 +4299,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/q6-sportback-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/q6-sportback-e-tron/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4327,13 +4329,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/rs-e-tron-gt",
           "primary_url": "https://ww4.audi.dk/priser/rs-e-tron-gt/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4357,13 +4359,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/rs-e-tron-gt-performance",
           "primary_url": "https://ww4.audi.dk/priser/rs-e-tron-gt-performance/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4387,13 +4389,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/s-e-tron-gt",
           "primary_url": "https://ww4.audi.dk/priser/s-e-tron-gt/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4417,13 +4419,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/s6-avant-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/s6-avant-e-tron/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4447,13 +4449,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/sq6-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/sq6-e-tron/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4477,19 +4479,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-10-26",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/bmw/i3",
           "primary_url": "https://kampagner.bmwservicepris.dk/bmw-kampagnepriser/?_serie=bmw-elbiler&_model=bmw-i3",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 490153,
+      "price": 449900,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4507,13 +4509,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/bmw/i5-m60",
           "primary_url": "https://kampagner.bmwservicepris.dk/bmw-kampagnepriser/?_serie=bmw-elbiler&_model=bmw-i5",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4537,13 +4539,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/bmw/i5",
           "primary_url": "https://kampagner.bmwservicepris.dk/bmw-kampagnepriser/?_serie=bmw-elbiler&_model=bmw-i5",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4567,13 +4569,13 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/bmw/ix3-2026",
           "primary_url": "https://kampagner.bmwservicepris.dk/bmw-kampagnepriser/?_serie=bmw-elbiler&_model=bmw-ix3",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4597,19 +4599,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-10-26",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/bmw/ix4",
           "primary_url": "https://kampagner.bmwservicepris.dk/bmw-kampagnepriser/?_serie=bmw-elbiler&_model=bmw-ix4",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 672903,
+      "price": 619900,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4627,19 +4629,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-10-26",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/bmw/ix5",
           "primary_url": "https://kampagner.bmwservicepris.dk/bmw-kampagnepriser/?_serie=bmw-elbiler&_model=bmw-ix5",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 973903,
+      "price": 899900,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4859,13 +4861,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/ford/e-tourneo-custom",
           "primary_url": "https://katalog.ford.dk/prislister/personbiler/tourneo-custom/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4889,13 +4891,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/ford/mustang-mach-e-gt",
           "primary_url": "https://katalog.ford.dk/prislister/personbiler/mustang-mach-e/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4979,19 +4981,19 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-10-27",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/hyundai/ioniq-3",
           "primary_url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-3/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 209995,
+      "price": 199995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -5039,13 +5041,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/kia/ev4-fastback",
           "primary_url": "https://api.kiaonline.dk/dokumenter/ev4-fastback-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5069,13 +5071,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/kia/ev6-gt-2026",
           "primary_url": "https://api.kiaonline.dk/dokumenter/ev6-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5099,13 +5101,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/kia/ev9-gt",
           "primary_url": "https://api.kiaonline.dk/dokumenter/ev9-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5129,13 +5131,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/kia/ev9-gt-line",
           "primary_url": "https://api.kiaonline.dk/dokumenter/ev9-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5159,13 +5161,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/kia/pv5-passenger",
           "primary_url": "https://api.kiaonline.dk/dokumenter/pv5-passenger-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5249,13 +5251,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-10-27",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/lexus/tz",
           "primary_url": "https://www.lexus.dk/content/dam/lexus/nmsc/denmark/documents/Lexus-TZ-PrislisteOGPrivatleasing.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5419,13 +5421,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-05",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/amg-cla-45",
           "primary_url": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/pressreleases/ny-cla-har-sat-rekord-paa-nurburgring-og-kan-blive-din-fra-623-punktum-000-kroner-3469430",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5449,13 +5451,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-05",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/amg-gt-4-door",
           "primary_url": "https://www.mercedes-benz.dk/passengercars/models/coupe/amg-gt-4-door/overview.html",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5479,13 +5481,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-05",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/c-klasse-2026",
           "primary_url": "https://www.mercedes-benz.dk/passengercars/models/saloon/c-class-electric/overview.html",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5509,13 +5511,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/cla-shooting-brake-eq",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/03_2026/standard/CLA%20CX174%20%28MY807%29%20prisliste%2004.03.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5539,13 +5541,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/cla-eq-2026",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/03_2026/standard/CLA%20CX174%20%28MY807%29%20prisliste%2004.03.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5569,13 +5571,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/eqe",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/09_26/standard/V295%20EQE%20prisliste%2008.04.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5599,13 +5601,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/eqs-450",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/05_2026/standard/V297%20EQS%20FL%20%28MY807%29%20prisliste%2007.05.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5629,13 +5631,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/eqs-suv-2026",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/01_2026/standard/X296%20EQS%20SUV%20prisliste%2001.01.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5659,13 +5661,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/mercedes-g-580-eq-2026",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/06_2026/standard/G580%20Electric%20AMG%20Edition%20prisliste%2023.06.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5689,13 +5691,13 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-05",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/gla",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/08_2026/standard/GLA%20electric%20prisliste%2030.07.2026.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5719,19 +5721,19 @@
       "origin": "automatic",
       "discovered": "2026-11-05",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/glb",
-          "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/03_2026/standard/GLB%20EQ%20X244%20%28MY807%29%20prisliste%2004.03.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/10_2026/standard/GLB%20EQ%20X244%20(MY807)%20prisliste%2007.10.2026.pdf",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 399900,
+      "price": 403853,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -5749,13 +5751,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mercedes-benz/glc-2026",
           "primary_url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/07_2026/standard/GLC%20X540%20%28MY807%29%20prisliste%2009.06.2026%20EKSTERN.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5779,13 +5781,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-06",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mg/mg4-2026",
           "primary_url": "https://api.mgmotors.dk/dokumenter/ny-mg4-ev-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5809,13 +5811,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mg/mg4-ev-urban",
           "primary_url": "https://api.mgmotors.dk/dokumenter/mg4-ev-urban-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5839,13 +5841,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mg/mgs6-ev",
           "primary_url": "https://api.mgmotors.dk/dokumenter/mgs6-ev-priser.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5869,13 +5871,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mini/aceman-2026",
           "primary_url": "https://www.mini.dk/da_DK/hjem/modeller/fuldelektrisk-mini-aceman/models.html",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5899,13 +5901,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/mini/cooper-electric-2026",
           "primary_url": "https://www.mini.dk/da_DK/hjem/modeller/fuldelektrisk-mini-cooper/models.html",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -5959,13 +5961,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/opel/corsa-electric-2026",
           "primary_url": "https://www.opel.dk/modeller/corsa-modeller/oversigt-corsa.html",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6019,13 +6021,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-4-2026",
           "primary_url": "https://www.polestar.com/dk/polestar-4-models/polestar-4-coupe/specifications/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6049,13 +6051,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-06",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-4-suv",
           "primary_url": "https://www.polestar.com/dk/polestar-4-models/polestar-4-suv/specifications/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6079,19 +6081,19 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/porsche/cayenne-turbo-electric",
-          "primary_url": "https://configurator.porsche.com/da-DK/",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.porsche.com/da-DK/models/",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 1954900,
+      "price": 1825900,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6109,19 +6111,19 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/porsche/taycan-cross-turismo",
-          "primary_url": "https://configurator.porsche.com/da-DK/",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.porsche.com/da-DK/models/",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 1139900,
+      "price": 1059900,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6139,19 +6141,19 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/porsche/taycan-sport-turismo",
-          "primary_url": "https://configurator.porsche.com/da-DK/",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.porsche.com/da-DK/models/",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 1009900,
+      "price": 939900,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6169,19 +6171,19 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/porsche/taycan-turbo-gt",
-          "primary_url": "https://configurator.porsche.com/da-DK/",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.porsche.com/da-DK/models/",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 2974900,
+      "price": 2759900,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6199,19 +6201,19 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/porsche/taycan-turbo-s",
-          "primary_url": "https://configurator.porsche.com/da-DK/",
-          "source_date": "2026-10-08",
+          "primary_url": "https://www.porsche.com/da-DK/models/",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 2509900,
+      "price": 2309900,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6229,13 +6231,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-07",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/land-rover/range-rover-electric-2026",
           "primary_url": "https://api.eu-denmark.lr.prod.reffine.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdEFEIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--00caecdff58512a9f50ec175cc94da76d664bc7e/L460_RR_BEV_Onepager_MY27_K9_LH.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6259,13 +6261,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-07",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/land-rover/range-rover-sport-electric",
           "primary_url": "https://api.eu-denmark.lr.prod.reffine.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdGdEIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--eddcc9bb702eacac72560a7888effc959c271eef/L461_RRS_BEV_Onepager_MY27_K3_LH.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6289,13 +6291,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/renault/renault-4-e-tech-2026",
           "primary_url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-renault-4-e-tech-electric.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6319,13 +6321,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/renault/renault-5-e-tech-2026",
           "primary_url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-renault-5-e-tech-electric.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6379,13 +6381,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/renault/twingo-e-tech",
           "primary_url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-twingo-e-tech-electric.pdf",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6409,19 +6411,19 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/elroq-rs",
           "primary_url": "https://ww4.skoda.dk/prislister/elroq/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 403895,
+      "price": 403995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6439,19 +6441,19 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/enyaq-coupe-rs",
           "primary_url": "https://ww4.skoda.dk/prislister/enyaq-coupe/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 479595,
+      "price": 484995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6469,13 +6471,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-07",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/epiq",
           "primary_url": "https://ww4.skoda.dk/prislister/epiq/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6499,13 +6501,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-07",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/peaq",
           "primary_url": "https://ww4.skoda.dk/prislister/peaq/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6559,13 +6561,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/tesla/model-3-highland-2026",
           "primary_url": "https://www.tesla.com/da_dk/model3/design",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6589,13 +6591,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/tesla/model-y-2026-facelift",
           "primary_url": "https://www.tesla.com/da_dk/modely/design",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6619,13 +6621,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-11-07",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/toyota/proace-verso",
           "primary_url": "https://modelinformation.toyota.dk/Toyota/specs/Prislister/proace-verso/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6679,19 +6681,19 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id3-2026",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 249995,
+      "price": 249895,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6709,19 +6711,19 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id7-gtx-2026",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id7/",
-          "source_date": "2026-10-08",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 549995,
+      "price": 599995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6739,19 +6741,19 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volvo/es90-2026",
-          "primary_url": "https://azure-eu-assets.contentstack.com/v3/assets/blt84e01a6904dbd2e8/bltaaaa646304b66314/6ac4ed5d496c1b62dc19d17a/MY27_ES90_Oktober-26_27-priser_KUN_Ultra_DEL-1.pdf",
-          "source_date": "2026-10-08",
+          "primary_url": "https://azure-eu-assets.contentstack.com/v3/assets/blt84e01a6904dbd2e8/blt105d9587a1e28ec0/6afd8b1b9c6ec33861effe4c/MY27_ES90_November-26_27-priser_KUN_Ultra_DEL-1.pdf",
+          "source_date": "2026-12-08",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 670860,
+      "price": 618972,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6799,14 +6801,16 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-08",
       "provenance": {
         "price": {
-          "label": "Peugeot E-3008 · dansk prisliste",
-          "url": "https://pricelists-api.cars4ever.eu/api/models/e-3008/retail",
-          "primary_url": "https://www.peugeot.dk/modeller/3008.html",
-          "source_date": "2026-11-08",
-          "kind": "retail-api"
+          "label": "Bil-Portalen (bil-portalen.dk)",
+          "url": "https://bil-portalen.dk/bil/peugeot/e-3008-2026",
+          "primary_url": "https://www.peugeot.dk/modeller/e-3008.html",
+          "source_date": "2026-12-08",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "kind": "licensed-feed"
         },
         "consumption": {
           "label": "Peugeot E-3008 · dansk prisliste",
