@@ -905,17 +905,15 @@
       "slug": "alfa-romeo-junior-core",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-09",
       "origin": "existing",
       "provenance": {
         "price": {
-          "label": "Bil-Portalen (bil-portalen.dk)",
-          "url": "https://bil-portalen.dk/bil/alfa-romeo/junior-elettrica",
+          "label": "Alfa Romeo Junior · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/Junior/retail",
           "primary_url": "https://www.alfaromeo.dk/modeller/junior-elettrica",
-          "source_date": "2026-12-08",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "kind": "licensed-feed"
+          "source_date": "2026-12-09",
+          "kind": "retail-api"
         },
         "consumption": {
           "label": "Alfa Romeo Junior · dansk prisliste",
@@ -6801,16 +6799,14 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-09",
       "provenance": {
         "price": {
-          "label": "Bil-Portalen (bil-portalen.dk)",
-          "url": "https://bil-portalen.dk/bil/peugeot/e-3008-2026",
-          "primary_url": "https://www.peugeot.dk/modeller/e-3008.html",
-          "source_date": "2026-12-08",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "kind": "licensed-feed"
+          "label": "Peugeot E-3008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-3008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/3008.html",
+          "source_date": "2026-12-09",
+          "kind": "retail-api"
         },
         "consumption": {
           "label": "Peugeot E-3008 · dansk prisliste",
