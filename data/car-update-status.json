@@ -1,8 +1,5 @@
 {
-  "updated_models": [
-    "alfa-romeo-junior-core",
-    "peugeot-e-3008-gt-el-210-a3a44fa2"
-  ],
+  "updated_models": [],
   "new_models": [],
   "unmatched_existing_variants": [
     {
@@ -322,7 +319,7 @@
     }
   ],
   "quarantine": [],
-  "checked_at": "2026-12-09T17:19:27.546161+00:00",
+  "checked_at": "2026-12-10T18:53:15.194845+00:00",
   "sources": [
     {
       "id": "retail-Junior",
