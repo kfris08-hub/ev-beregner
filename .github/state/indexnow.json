@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-11",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-12-10",
+      "lastmod": "2026-12-11",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -1264,8 +1264,8 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-12-10T21:17:43.235512+00:00",
-    "submitted": 1,
+    "checked_at": "2026-12-11T22:20:45.964408+00:00",
+    "submitted": 2,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
     "google_submission": false
