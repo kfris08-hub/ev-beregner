@@ -6900,13 +6900,13 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": true,
-      "modified": "2026-11-08",
+      "modified": "2026-12-14",
       "provenance": {
         "price": {
           "label": "Peugeot E-5008 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-5008/retail",
           "primary_url": "https://www.peugeot.dk/modeller/5008.html",
-          "source_date": "2026-11-08",
+          "source_date": "2026-12-14",
           "kind": "retail-api"
         },
         "consumption": {
@@ -6931,7 +6931,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 314990,
+      "price": 364990,
       "battery": 73.0,
       "range": 500,
       "consumption": 17.8,
