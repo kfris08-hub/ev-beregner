@@ -1,7 +1,5 @@
 {
-  "updated_models": [
-    "peugeot-e-5008-vision-el-210-770c7959"
-  ],
+  "updated_models": [],
   "new_models": [],
   "unmatched_existing_variants": [
     {
@@ -321,7 +319,7 @@
     }
   ],
   "quarantine": [],
-  "checked_at": "2026-12-14T19:59:19.876729+00:00",
+  "checked_at": "2026-12-15T23:46:29.348225+00:00",
   "sources": [
     {
       "id": "retail-Junior",
