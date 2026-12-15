@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "petrol95": 13.39,
-  "diesel": 14.39,
+  "diesel": 14.29,
   "currency": "DKK",
   "unit": "DKK/l",
   "price_type": "pump_average",
@@ -9,9 +9,9 @@
   "source_chain": "OK",
   "source_url": "https://mobility-prices.ok.dk/api/v1/fuel-prices",
   "documentation_url": "https://www.ok.dk/globalassets/pdfer/diverse/offentlig-api-dokumentation.pdf",
-  "updated": "2026-12-14T22:22:10+00:00",
-  "checked_at": "2026-12-14T22:22:10+00:00",
-  "source_date": "2026-12-14",
+  "updated": "2026-12-15T16:42:46+00:00",
+  "checked_at": "2026-12-15T16:42:46+00:00",
+  "source_date": "2026-12-15",
   "coverage": {
     "petrol95": 690,
     "diesel": 691
@@ -22,12 +22,12 @@
       "max": 13.39
     },
     "diesel": {
-      "min": 14.39,
+      "min": 14.29,
       "max": 14.39
     }
   },
-  "latest_station_update": "2026-12-14T22:20:35+00:00",
-  "oldest_station_update": "2026-12-14T22:20:35+00:00",
+  "latest_station_update": "2026-12-15T16:41:07+00:00",
+  "oldest_station_update": "2026-12-15T16:41:07+00:00",
   "station_max_age_hours": 72,
   "excluded_stations": 0,
   "method": "Unweighted mean: each current OK station counts once per standard product. Not a national average or a local quote."
