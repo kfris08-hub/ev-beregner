@@ -392,7 +392,7 @@
     {
       "brand": "Volkswagen",
       "model": "ID. Polo Trend",
-      "price": 189995,
+      "price": 209995,
       "battery": 37,
       "range": 323,
       "consumption": 13.0,
@@ -400,14 +400,14 @@
       "slug": "volkswagen-id-polo-trend",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-21",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id-polo",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id-polo/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-21",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
