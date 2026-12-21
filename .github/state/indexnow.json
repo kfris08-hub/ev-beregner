@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-21",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-12-20",
+      "lastmod": "2026-12-21",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -123,7 +123,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/volkswagen-id-polo-trend/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-21",
       "images": [
         "https://www.evberegn.dk/assets/cars/volkswagen-id-polo-trend-a1a183f739ea.webp"
       ]
@@ -1264,8 +1264,8 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-12-20T11:06:12.187514+00:00",
-    "submitted": 1,
+    "checked_at": "2026-12-21T13:28:55.169623+00:00",
+    "submitted": 3,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
     "google_submission": false
