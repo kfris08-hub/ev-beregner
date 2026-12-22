@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-22",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-22",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -1191,7 +1191,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-5008-vision-el-210-770c7959/": {
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-22",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-e-5008-e-5008-allure-34950359a4dd.webp"
       ]
@@ -1264,7 +1264,7 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-12-21T13:28:55.169623+00:00",
+    "checked_at": "2026-12-22T12:56:51.853951+00:00",
     "submitted": 3,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
