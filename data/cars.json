@@ -3724,13 +3724,64 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-12-01",
+      "modified": "2026-12-28",
       "provenance": {
         "price": {
           "label": "Peugeot E-208 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
           "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-12-01",
+          "source_date": "2026-12-28",
+          "kind": "retail-api"
+        },
+        "consumption": {
+          "label": "Peugeot E-208 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/208.html",
+          "source_date": "2026-10-25",
+          "kind": "retail-api"
+        },
+        "range": {
+          "label": "Peugeot E-208 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/208.html",
+          "source_date": "2026-10-25",
+          "kind": "retail-api"
+        },
+        "battery": {
+          "label": "Peugeot E-208 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/208.html",
+          "source_date": "2026-10-25",
+          "kind": "retail-api"
+        }
+      },
+      "price": 169990,
+      "battery": 50.0,
+      "range": 362,
+      "consumption": 15.4,
+      "charging": null,
+      "source_ids": [
+        "https://pricelists-api.cars4ever.eu/api/models/e-208/retail|Style|EL 136 / 50 kWh",
+        "https://bil-portalen.dk/bil/peugeot/e-208|Style EL 136 (50 kWh)"
+      ],
+      "price_note": "Vejledende pris. Udstyr og eventuelle kampagnevilkår fremgår af producentens prisliste.",
+      "discovered": "2026-10-25",
+      "model_family": "Peugeot E-208"
+    },
+    {
+      "slug": "peugeot-e-208-allure-el-156-54-kwh-69e95618",
+      "brand": "Peugeot",
+      "model": "E-208 Allure EL 156 / 54 kWh",
+      "status": "active",
+      "origin": "automatic",
+      "indexable": true,
+      "modified": "2026-12-28",
+      "provenance": {
+        "price": {
+          "label": "Peugeot E-208 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/208.html",
+          "source_date": "2026-12-28",
           "kind": "retail-api"
         },
         "consumption": {
@@ -3756,57 +3807,6 @@
         }
       },
       "price": 189990,
-      "battery": 50.0,
-      "range": 362,
-      "consumption": 15.4,
-      "charging": null,
-      "source_ids": [
-        "https://pricelists-api.cars4ever.eu/api/models/e-208/retail|Style|EL 136 / 50 kWh",
-        "https://bil-portalen.dk/bil/peugeot/e-208|Style EL 136 (50 kWh)"
-      ],
-      "price_note": "Vejledende pris. Udstyr og eventuelle kampagnevilkår fremgår af producentens prisliste.",
-      "discovered": "2026-10-25",
-      "model_family": "Peugeot E-208"
-    },
-    {
-      "slug": "peugeot-e-208-allure-el-156-54-kwh-69e95618",
-      "brand": "Peugeot",
-      "model": "E-208 Allure EL 156 / 54 kWh",
-      "status": "active",
-      "origin": "automatic",
-      "indexable": true,
-      "modified": "2026-12-03",
-      "provenance": {
-        "price": {
-          "label": "Peugeot E-208 · dansk prisliste",
-          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
-          "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-12-03",
-          "kind": "retail-api"
-        },
-        "consumption": {
-          "label": "Peugeot E-208 · dansk prisliste",
-          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
-          "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-10-25",
-          "kind": "retail-api"
-        },
-        "range": {
-          "label": "Peugeot E-208 · dansk prisliste",
-          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
-          "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-10-25",
-          "kind": "retail-api"
-        },
-        "battery": {
-          "label": "Peugeot E-208 · dansk prisliste",
-          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
-          "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-10-25",
-          "kind": "retail-api"
-        }
-      },
-      "price": 204990,
       "battery": 54.0,
       "range": 432,
       "consumption": 14.1,
@@ -3825,13 +3825,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-12-03",
+      "modified": "2026-12-28",
       "provenance": {
         "price": {
           "label": "Peugeot E-208 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
           "primary_url": "https://www.peugeot.dk/modeller/208.html",
-          "source_date": "2026-12-03",
+          "source_date": "2026-12-28",
           "kind": "retail-api"
         },
         "consumption": {
@@ -3856,7 +3856,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 229990,
+      "price": 214990,
       "battery": 54.0,
       "range": 400,
       "consumption": 14.4,
@@ -4125,13 +4125,13 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-12-01",
+      "modified": "2026-12-28",
       "provenance": {
         "price": {
           "label": "Peugeot E-2008 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
           "primary_url": "https://www.peugeot.dk/modeller/2008.html",
-          "source_date": "2026-12-01",
+          "source_date": "2026-12-28",
           "kind": "retail-api"
         },
         "consumption": {
@@ -4156,7 +4156,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 219990,
+      "price": 199990,
       "battery": 50.0,
       "range": 331,
       "consumption": 15.9,
@@ -6799,13 +6799,13 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": true,
-      "modified": "2026-12-09",
+      "modified": "2026-12-28",
       "provenance": {
         "price": {
           "label": "Peugeot E-3008 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-3008/retail",
           "primary_url": "https://www.peugeot.dk/modeller/3008.html",
-          "source_date": "2026-12-09",
+          "source_date": "2026-12-28",
           "kind": "retail-api"
         },
         "consumption": {
@@ -6830,7 +6830,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 304990,
+      "price": 294990,
       "battery": 73.0,
       "range": 519,
       "consumption": 17.1,
@@ -7081,13 +7081,13 @@
       "origin": "automatic",
       "discovered": "2026-12-01",
       "indexable": true,
-      "modified": "2026-12-01",
+      "modified": "2026-12-28",
       "provenance": {
         "price": {
           "label": "Peugeot E-2008 · dansk prisliste",
           "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
           "primary_url": "https://www.peugeot.dk/modeller/2008.html",
-          "source_date": "2026-12-01",
+          "source_date": "2026-12-28",
           "kind": "retail-api"
         },
         "consumption": {
@@ -7112,7 +7112,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 249990,
+      "price": 229990,
       "battery": 54.0,
       "range": 401,
       "consumption": 15.4,
@@ -7120,6 +7120,56 @@
       "model_family": "Peugeot E-2008",
       "source_ids": [
         "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail|GT Limited|EL 156 / 54 kWh"
+      ],
+      "price_note": "Vejledende pris. Udstyr og eventuelle kampagnevilkår fremgår af producentens prisliste."
+    },
+    {
+      "slug": "peugeot-e-2008-gt-limited-sky-el-156-54-kwh-d5c202d2",
+      "brand": "Peugeot",
+      "model": "E-2008 GT Limited SKY EL 156 / 54 kWh",
+      "status": "active",
+      "origin": "automatic",
+      "discovered": "2026-12-28",
+      "indexable": true,
+      "modified": "2026-12-28",
+      "provenance": {
+        "price": {
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2026-12-28",
+          "kind": "retail-api"
+        },
+        "consumption": {
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2026-12-28",
+          "kind": "retail-api"
+        },
+        "range": {
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2026-12-28",
+          "kind": "retail-api"
+        },
+        "battery": {
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2026-12-28",
+          "kind": "retail-api"
+        }
+      },
+      "price": 234990,
+      "battery": 54.0,
+      "range": 403,
+      "consumption": 15.9,
+      "charging": null,
+      "model_family": "Peugeot E-2008",
+      "source_ids": [
+        "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail|GT Limited SKY|EL 156 / 54 kWh"
       ],
       "price_note": "Vejledende pris. Udstyr og eventuelle kampagnevilkår fremgår af producentens prisliste."
     }

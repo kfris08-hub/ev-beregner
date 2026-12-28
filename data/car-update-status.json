@@ -1,6 +1,16 @@
 {
-  "updated_models": [],
-  "new_models": [],
+  "updated_models": [
+    "peugeot-e-2008-gt-limited-el-156-54-kwh-0d770eac",
+    "peugeot-e-2008-gt-limited-sky-el-156-54-kwh-d5c202d2",
+    "peugeot-e-2008-style-el-136-50-kwh-ab81ad96",
+    "peugeot-e-208-allure-el-156-54-kwh-69e95618",
+    "peugeot-e-208-gt-el-156-54-kwh-e3218d76",
+    "peugeot-e-208-style-el-136-50-kwh-a5afbfc4",
+    "peugeot-e-3008-gt-el-210-a3a44fa2"
+  ],
+  "new_models": [
+    "peugeot-e-2008-gt-limited-sky-el-156-54-kwh-d5c202d2"
+  ],
   "unmatched_existing_variants": [
     {
       "family": "Audi Q4 e-tron",
@@ -319,7 +329,7 @@
     }
   ],
   "quarantine": [],
-  "checked_at": "2026-12-27T10:41:55.745098+00:00",
+  "checked_at": "2026-12-28T12:23:31.460871+00:00",
   "sources": [
     {
       "id": "retail-Junior",
@@ -329,7 +339,7 @@
     {
       "id": "retail-e-208",
       "status": "ok",
-      "records": 6
+      "records": 4
     },
     {
       "id": "retail-e-2008",
@@ -353,8 +363,8 @@
     }
   ],
   "source_rejections": [],
-  "active_models": 285,
-  "automatically_priced_models": 158,
+  "active_models": 286,
+  "automatically_priced_models": 159,
   "legacy_models_without_automatic_price": 125,
   "historical_models": 2,
   "pending_indexing": 84

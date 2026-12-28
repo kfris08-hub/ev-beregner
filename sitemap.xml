@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.evberegn.dk/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/</loc>
@@ -1291,21 +1291,21 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/peugeot-e-208-style-el-136-50-kwh-a5afbfc4/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/peugeot-208-e-208-vision-05c7d449106b.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/peugeot-e-208-allure-el-156-54-kwh-69e95618/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/peugeot-208-e-208-vision-05c7d449106b.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/peugeot-e-208-gt-el-156-54-kwh-e3218d76/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/peugeot-208-e-208-vision-05c7d449106b.webp</image:loc>
     </image:image>
@@ -1347,7 +1347,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/peugeot-e-2008-style-el-136-50-kwh-ab81ad96/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp</image:loc>
     </image:image>
@@ -1375,7 +1375,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/peugeot-e-3008-gt-el-210-a3a44fa2/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/peugeot-e-3008-e-3008-allure-deb2cce4f13d.webp</image:loc>
     </image:image>
@@ -1410,7 +1410,14 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/peugeot-e-2008-gt-limited-el-156-54-kwh-0d770eac/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.evberegn.dk/elbil/peugeot-e-2008-gt-limited-sky-el-156-54-kwh-d5c202d2/</loc>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp</image:loc>
     </image:image>
