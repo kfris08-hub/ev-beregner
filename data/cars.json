@@ -2347,7 +2347,7 @@
     {
       "brand": "Volkswagen",
       "model": "ID.7 Pure",
-      "price": 369995,
+      "price": 349995,
       "battery": 59,
       "range": 388,
       "consumption": 15.5,
@@ -2355,14 +2355,14 @@
       "slug": "volkswagen-id-7-pure",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-29",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id7-pro-s",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id7/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-28",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6709,19 +6709,19 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-29",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id7-gtx-2026",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id7/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-28",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 599995,
+      "price": 499995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6769,19 +6769,19 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-29",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/xpeng/g9l",
-          "primary_url": "https://store.xpeng.com/dk/configurator/G9L",
-          "source_date": "2026-10-19",
+          "primary_url": "https://www.mynewsdesk.com/dk/xpeng/pressreleases/xpeng-saenker-prisen-paa-g9l-med-40-punktum-000-kr-3478979",
+          "source_date": "2026-12-28",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 639995,
+      "price": 599995,
       "battery": null,
       "range": null,
       "consumption": null,

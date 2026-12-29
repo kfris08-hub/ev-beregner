@@ -1,16 +1,10 @@
 {
   "updated_models": [
-    "peugeot-e-2008-gt-limited-el-156-54-kwh-0d770eac",
-    "peugeot-e-2008-gt-limited-sky-el-156-54-kwh-d5c202d2",
-    "peugeot-e-2008-style-el-136-50-kwh-ab81ad96",
-    "peugeot-e-208-allure-el-156-54-kwh-69e95618",
-    "peugeot-e-208-gt-el-156-54-kwh-e3218d76",
-    "peugeot-e-208-style-el-136-50-kwh-a5afbfc4",
-    "peugeot-e-3008-gt-el-210-a3a44fa2"
+    "volkswagen-id-7-gtx-max-340-hk-4motion-86-kwh-fdeaf482",
+    "volkswagen-id-7-pure",
+    "xpeng-g9l-rwd-long-range-ultra-7-sder-3073e60b"
   ],
-  "new_models": [
-    "peugeot-e-2008-gt-limited-sky-el-156-54-kwh-d5c202d2"
-  ],
+  "new_models": [],
   "unmatched_existing_variants": [
     {
       "family": "Audi Q4 e-tron",
@@ -329,7 +323,7 @@
     }
   ],
   "quarantine": [],
-  "checked_at": "2026-12-28T12:23:31.460871+00:00",
+  "checked_at": "2026-12-29T11:36:45.059494+00:00",
   "sources": [
     {
       "id": "retail-Junior",
