@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-29",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-12-28",
+      "lastmod": "2026-12-29",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -681,7 +681,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/volkswagen-id-7-pure/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-29",
       "images": [
         "https://www.evberegn.dk/assets/cars/volkswagen-id-7-pure-18a145378904.webp"
       ]
@@ -1270,8 +1270,8 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-12-28T14:47:36.917811+00:00",
-    "submitted": 9,
+    "checked_at": "2026-12-29T13:54:46.383247+00:00",
+    "submitted": 3,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
     "google_submission": false
