@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-12-29",
+      "lastmod": "2026-12-30",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-12-29",
+      "lastmod": "2026-12-30",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -57,7 +57,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/byd-dolphin-surf-active/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-30",
       "images": [
         "https://www.evberegn.dk/assets/cars/byd-dolphin-surf-active-7e8f137312d3.webp"
       ]
@@ -243,7 +243,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/suzuki-e-vitara-club-2wd/": {
-      "lastmod": "2026-10-25",
+      "lastmod": "2026-12-30",
       "images": [
         "https://www.evberegn.dk/assets/cars/suzuki-e-vitara-club-2wd-3ef8f90ddf9b.webp"
       ]
@@ -507,7 +507,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/skoda-enyaq-60-selection/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-30",
       "images": [
         "https://www.evberegn.dk/assets/cars/skoda-enyaq-60-selection-cf07a606cc0b.webp"
       ]
@@ -849,7 +849,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/polestar-2-long-range-single-motor-rwd/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-30",
       "images": [
         "https://www.evberegn.dk/assets/cars/polestar-2-long-range-single-motor-rwd-7912c1426f20.webp"
       ]
@@ -897,7 +897,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/audi-q6-e-tron-e-tron-s-line-plus/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-30",
       "images": [
         "https://www.evberegn.dk/assets/cars/audi-q6-e-tron-e-tron-s-line-plus-95d5444c327e.webp"
       ]
@@ -993,7 +993,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/polestar-3-rear-motor/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-30",
       "images": [
         "https://www.evberegn.dk/assets/cars/polestar-3-rear-motor-4bf79fca5cc7.webp"
       ]
@@ -1053,7 +1053,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/audi-e-tron-gt-quattro-pro/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-30",
       "images": [
         "https://www.evberegn.dk/assets/cars/audi-e-tron-gt-quattro-pro-01f8235ea97f.webp"
       ]
@@ -1083,7 +1083,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/polestar-5-dual-motor/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-30",
       "images": [
         "https://www.evberegn.dk/assets/cars/polestar-5-dual-motor-946aaddfe7b2.webp"
       ]
@@ -1220,6 +1220,12 @@
         "https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp"
       ]
     },
+    "https://www.evberegn.dk/elbil/peugeot-e-3008-vision-el-210-df02b467/": {
+      "lastmod": "2026-12-30",
+      "images": [
+        "https://www.evberegn.dk/assets/cars/peugeot-e-3008-e-3008-allure-deb2cce4f13d.webp"
+      ]
+    },
     "https://www.evberegn.dk/beregnere/ladepris/": {
       "lastmod": "2026-11-20",
       "images": []
@@ -1270,8 +1276,8 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-12-29T13:54:46.383247+00:00",
-    "submitted": 3,
+    "checked_at": "2026-12-30T13:06:45.717939+00:00",
+    "submitted": 11,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
     "google_submission": false
