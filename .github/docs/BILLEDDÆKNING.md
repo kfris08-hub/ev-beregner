@@ -1,6 +1,6 @@
 # Billeddækning
 
-263 af 286 aktive modelsider har et fast, lokalt modelbillede med kilde, fotograf og licens.
+264 af 288 aktive modelsider har et fast, lokalt modelbillede med kilde, fotograf og licens.
 
 Billederne viser modellen. Udstyrsvariant, fælge og farve kan afvige; det er angivet ved billederne. Ingen billeder vælges ved automatisk søgning i besøgendes browser.
 
@@ -31,6 +31,7 @@ Billederne viser modellen. Udstyrsvariant, fælge og farve kan afvige; det er an
 | Volkswagen ID.3 Neo Trend 170 hk (50 kWh) | [/elbil/volkswagen-id-3-neo-trend-170-hk-50-kwh-48608d43/](https://www.evberegn.dk/elbil/volkswagen-id-3-neo-trend-170-hk-50-kwh-48608d43/) | Nyt modelnavn fra dokumenteret datakilde; intet kontrolleret foto tilgængeligt. |
 | XPENG G9L RWD Long Range Ultra (7 sæder) | [/elbil/xpeng-g9l-rwd-long-range-ultra-7-sder-3073e60b/](https://www.evberegn.dk/elbil/xpeng-g9l-rwd-long-range-ultra-7-sder-3073e60b/) | Nyt modelnavn fra dokumenteret datakilde; intet kontrolleret foto tilgængeligt. |
 | Dacia Spring Journey (60 kW, 27,5 kWh LFP) | [/elbil/dacia-spring-journey-60-kw-27-5-kwh-lfp-c6850451/](https://www.evberegn.dk/elbil/dacia-spring-journey-60-kw-27-5-kwh-lfp-c6850451/) | Nyt modelnavn fra dokumenteret datakilde; intet kontrolleret foto tilgængeligt. |
+| Leapmotor C10 Look 69,9 kWh RWD | [/elbil/leapmotor-c10-look-69-9-kwh-rwd-a91a4579/](https://www.evberegn.dk/elbil/leapmotor-c10-look-69-9-kwh-rwd-a91a4579/) | Nyt modelnavn fra dokumenteret datakilde; intet kontrolleret foto tilgængeligt. |
 
 ## Udtagne varianter og tidligere modelnavn
 

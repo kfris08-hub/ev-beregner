@@ -1,10 +1,40 @@
 {
   "updated_models": [
-    "volkswagen-id-7-gtx-max-340-hk-4motion-86-kwh-fdeaf482",
-    "volkswagen-id-7-pure",
-    "xpeng-g9l-rwd-long-range-ultra-7-sder-3073e60b"
+    "audi-a2-e-tron-125-kw-7fec4126",
+    "audi-a6-avant-e-tron-s-line-plus-210-kw-286-hk-c42a5dcf",
+    "audi-a6-sportback-e-tron-s-line-plus-210-kw-286-hk-16340766",
+    "audi-e-tron-gt-quattro-pro",
+    "audi-q4-sportback-e-tron-150-kw-204-hk-bc06455a",
+    "audi-q6-e-tron-e-tron-s-line-plus",
+    "audi-q6-sportback-e-tron-s-line-plus-185-kw-252-hk-2407c33c",
+    "audi-rs-e-tron-gt-performance-pro-550-kw-748-hk-1c77b535",
+    "audi-rs-e-tron-gt-pro-500-kw-680-hk-ce71e289",
+    "audi-s-e-tron-gt-pro-435-kw-591-hk-c86d016c",
+    "audi-s6-avant-e-tron-quattro-370-kw-503-hk-395e6105",
+    "audi-sq6-e-tron-quattro-360-kw-490-hk-4ddf8aaf",
+    "byd-dolphin-surf-active",
+    "gac-aion-ut-city-44-kwh-lfp-292db36f",
+    "leapmotor-c10-look-69-9-kwh-rwd-a91a4579",
+    "peugeot-e-3008-vision-el-210-df02b467",
+    "polestar-2-long-range-single-motor-rwd",
+    "polestar-3-rear-motor",
+    "polestar-4-coupe-single-motor-rear-motor-0e4e33a7",
+    "polestar-4-suv-rear-motor-45df552b",
+    "polestar-5-dual-motor",
+    "renault-4-e-tech-electric-evolution-40-kwh-4f6b5cef",
+    "renault-5-e-tech-electric-evolution-40-kwh-120-hk-d51cfe82",
+    "skoda-elroq-rs-4x4-250-kw-340-hk-cd5fd72c",
+    "skoda-enyaq-60-selection",
+    "skoda-enyaq-coupe-rs-4x4-250-kw-340-hk-6b5a9fa9",
+    "skoda-peaq-60-selection-150-kw-204-hk-50ea8b6c",
+    "suzuki-e-vitara-club-2wd",
+    "volkswagen-id-3-neo-trend-170-hk-50-kwh-48608d43",
+    "volkswagen-id-tiguan-trend-190-hk-58-kwh-ac88f851"
   ],
-  "new_models": [],
+  "new_models": [
+    "peugeot-e-3008-vision-el-210-df02b467",
+    "leapmotor-c10-look-69-9-kwh-rwd-a91a4579"
+  ],
   "unmatched_existing_variants": [
     {
       "family": "Audi Q4 e-tron",
@@ -323,7 +353,7 @@
     }
   ],
   "quarantine": [],
-  "checked_at": "2026-12-29T11:36:45.059494+00:00",
+  "checked_at": "2026-12-30T11:14:28.451396+00:00",
   "sources": [
     {
       "id": "retail-Junior",
@@ -343,7 +373,7 @@
     {
       "id": "retail-e-3008",
       "status": "ok",
-      "records": 2
+      "records": 3
     },
     {
       "id": "retail-e-5008",
@@ -353,13 +383,13 @@
     {
       "id": "bil-portalen",
       "status": "ok",
-      "records": 202
+      "records": 203
     }
   ],
   "source_rejections": [],
-  "active_models": 286,
-  "automatically_priced_models": 159,
+  "active_models": 288,
+  "automatically_priced_models": 161,
   "legacy_models_without_automatic_price": 125,
   "historical_models": 2,
-  "pending_indexing": 84
+  "pending_indexing": 85
 }

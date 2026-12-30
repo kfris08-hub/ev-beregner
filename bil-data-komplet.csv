@@ -82,7 +82,7 @@ Kia;EV5 Standard Range Access;299999;58;366;17.0;150
 MG;S6 EV Luxury Long Range RWD;299999;77;530;16.5;144
 Tesla;Model Y Standard RWD;304990;60;534;15.5;250
 Peugeot;e-308 e-308 Allure;304990;54;416;15.6;100
-Skoda;Enyaq 60 Selection;309995;59;437;15.4;165
+Skoda;Enyaq 60 Selection;310995;59;437;15.4;165
 GWM;ORA 03 Standard 57 kWh;305500;57.7;400;16.7;67
 Renault;Scenic E-Tech Evolution 60 kWh;309990;60;430;16.3;130
 Smart;#3 Premium;309990;62;455;16.5;150
@@ -147,7 +147,7 @@ Alpine;A390 GT;509990;89;555;18.5;190
 Hyundai;IONIQ 9 RWD Advanced;509995;110.3;620;19.9;350
 BMW;i5 (2023) eDrive40 M Sport;519900;81.2;582;17.0;205
 Audi;A6 e-tron Sportback Progress plus;519990;94.9;756;14.0;270
-Audi;Q6 e-tron e-tron S line plus;519990;83;625;15.5;270
+Audi;Q6 e-tron e-tron S line plus;520990;83;625;15.5;270
 Mercedes-Benz;EQE 350+;535554;96;690;16.0;170
 Hyundai;IONIQ 6 N AWD;539995;84;448;21.0;350
 Genesis;GV70 Electrified Advanced AWD;541100;84;455;21.0;240
@@ -173,7 +173,7 @@ Volvo;EX90 Twin Motor AWD;879900;107;614;20.5;250
 BMW;iX M70 M70 xDrive;899990;108.9;600;21.0;195
 BMW;i7 xDrive40;899990;101.7;625;18.4;195
 Porsche;Taycan Taycan;929900;89;678;16.7;320
-Audi;e-tron GT quattro Pro;1189990;97;622;18.0;320
+Audi;e-tron GT quattro Pro;929990;97;622;18.0;320
 Porsche;Cayenne Electric Cayenne E4;1069900;108;642;20.0;390
 Tesla;Model S Long Range AWD;1090000;100;634;18.0;250
 BMW;iX M60 M60 xDrive;1099900;105.2;566;22.0;195
@@ -191,16 +191,16 @@ Peugeot;E-208 GTi EL 281 / 54 kWh;299990;54.0;353;17.0;
 Peugeot;E-2008 GT EL 156 / 54 kWh;239990;54.0;401;15.4;
 Peugeot;E-2008 GT SKY EL 156 / 54 kWh;244990;54.0;403;15.9;
 Peugeot;E-2008 Style EL 136 / 50 kWh;199990;50.0;331;15.9;
-Audi;A2 e-tron 125 kW;279990;;;;
-Audi;A6 Avant e-tron S line plus 210 kW (286 hk);534990;;;;
-Audi;A6 Sportback e-tron S line plus 210 kW (286 hk);519990;;;;
-Audi;Q4 Sportback e-tron 150 kW (204 hk);380990;;;;
-Audi;Q6 Sportback e-tron S line plus 185 kW (252 hk);544990;;;;
-Audi;RS e-tron GT Pro 500 kW (680 hk);1377990;;;;
-Audi;RS e-tron GT performance Pro 550 kW (748 hk);1537990;;;;
-Audi;S e-tron GT Pro 435 kW (591 hk);1117990;;;;
-Audi;S6 Avant e-tron quattro 370 kW (503 hk);954990;;;;
-Audi;SQ6 e-tron quattro 360 kW (490 hk);764990;;;;
+Audi;A2 e-tron 125 kW;280990;;;;
+Audi;A6 Avant e-tron S line plus 210 kW (286 hk);535990;;;;
+Audi;A6 Sportback e-tron S line plus 210 kW (286 hk);520990;;;;
+Audi;Q4 Sportback e-tron 150 kW (204 hk);381990;;;;
+Audi;Q6 Sportback e-tron S line plus 185 kW (252 hk);545990;;;;
+Audi;RS e-tron GT Pro 500 kW (680 hk);1378990;;;;
+Audi;RS e-tron GT performance Pro 550 kW (748 hk);1538990;;;;
+Audi;S e-tron GT Pro 435 kW (591 hk);1118990;;;;
+Audi;S6 Avant e-tron quattro 370 kW (503 hk);955990;;;;
+Audi;SQ6 e-tron quattro 360 kW (490 hk);765990;;;;
 BMW;i3 (Neue Klasse) i3 40 xDrive Active;449900;;;;
 BMW;i5 M60 xDrive Fully Charged;1039900;;;;
 BMW;i5 Sedan i5 eDrive40 M Sport;544900;;;;
@@ -264,16 +264,16 @@ Renault;4 E-Tech electric Evolution (40 kWh);199990;;;;
 Renault;5 E-Tech electric Evolution 40 kWh 120 hk;189990;;;;
 Renault;Scenic E-Tech electric Techno 87 kWh 220 hk;299990;;;;
 Renault;Twingo E-Tech electric Evolution 27,5 kWh 80 hk;146990;;;;
-Skoda;Elroq RS 4x4 250 kW (340 hk);403995;;;;
-Skoda;Enyaq Coupé RS 4x4 250 kW (340 hk);484995;;;;
+Skoda;Elroq RS 4x4 250 kW (340 hk);390995;;;;
+Skoda;Enyaq Coupé RS 4x4 250 kW (340 hk);445995;;;;
 Skoda;Epiq 35 Essence 85 kW (116 hk);189995;;;;
-Skoda;Peaq 60 Selection 150 kW (204 hk);340095;;;;
+Skoda;Peaq 60 Selection 150 kW (204 hk);339995;;;;
 Subaru;Uncharted Adventure FWD (57,7 kWh);289900;;;;
 Tesla;Model 3 Highland 2026 Model 3 Baghjulstræk;269990;;;;
 Tesla;Model Y (2026 Facelift) Model Y Baghjulstræk;304990;;;;
 Toyota;Proace Verso Electric Combi Long 75 kWh 136 hk, 9 personer;464900;;;;
 Volkswagen;ID. Tiguan Trend 190 hk (58 kWh);299995;;;;
-Volkswagen;ID.3 Neo Trend 170 hk (50 kWh);249895;;;;
+Volkswagen;ID.3 Neo Trend 170 hk (50 kWh);249995;;;;
 Volkswagen;ID.7 GTX Max 340 hk 4MOTION (86 kWh);499995;;;;
 Volvo;ES90 Single Motor Ultra;618972;;;;
 XPENG;G9L RWD Long Range Ultra (7 sæder);599995;;;;
@@ -285,3 +285,5 @@ Peugeot;E-5008 GT Limited EL 210;359990;73.0;497;17.9;
 Dacia;Spring Journey (60 kW, 27,5 kWh LFP);145990;;;;
 Peugeot;E-2008 GT Limited EL 156 / 54 kWh;229990;54.0;401;15.4;
 Peugeot;E-2008 GT Limited SKY EL 156 / 54 kWh;234990;54.0;403;15.9;
+Peugeot;E-3008 Vision EL 210;269990;73.0;525;16.8;
+Leapmotor;C10 Look 69,9 kWh RWD;259990;;;;

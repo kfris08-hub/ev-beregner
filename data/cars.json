@@ -146,14 +146,14 @@
       "slug": "byd-dolphin-surf-active",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/byd/dolphin-surf-2026",
           "primary_url": "https://www.bydauto.dk/modeller/byd-dolphin-surf/pris-og-detaljer",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -832,14 +832,14 @@
       "slug": "suzuki-e-vitara-club-2wd",
       "status": "active",
       "indexable": true,
-      "modified": "2026-10-25",
+      "modified": "2026-12-30",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/suzuki/e-vitara",
           "primary_url": "https://brochurer.suzuki.dk/priser/suzuki-e-vitara-priser-og-udstyr/",
-          "source_date": "2026-10-09",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -1780,7 +1780,7 @@
     {
       "brand": "Skoda",
       "model": "Enyaq 60 Selection",
-      "price": 309995,
+      "price": 310995,
       "battery": 59,
       "range": 437,
       "consumption": 15.4,
@@ -1788,14 +1788,14 @@
       "slug": "skoda-enyaq-60-selection",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/enyaq-2026-facelift",
           "primary_url": "https://ww4.skoda.dk/prislister/enyaq/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -2859,14 +2859,14 @@
       "slug": "polestar-2-long-range-single-motor-rwd",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-2",
           "primary_url": "https://www.polestar.com/dk/polestar-2/specifications/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3013,7 +3013,7 @@
     {
       "brand": "Audi",
       "model": "Q6 e-tron e-tron S line plus",
-      "price": 519990,
+      "price": 520990,
       "battery": 83,
       "range": 625,
       "consumption": 15.5,
@@ -3021,14 +3021,14 @@
       "slug": "audi-q6-e-tron-e-tron-s-line-plus",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/q6-e-tron-2026",
           "primary_url": "https://ww4.audi.dk/priser/q6-e-tron/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3303,14 +3303,14 @@
       "slug": "polestar-3-rear-motor",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-3-2026",
           "primary_url": "https://www.polestar.com/dk/polestar-3/specifications/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3487,7 +3487,7 @@
     {
       "brand": "Audi",
       "model": "e-tron GT quattro Pro",
-      "price": 1189990,
+      "price": 929990,
       "battery": 97,
       "range": 622,
       "consumption": 18.0,
@@ -3495,14 +3495,14 @@
       "slug": "audi-e-tron-gt-quattro-pro",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/e-tron-gt",
           "primary_url": "https://ww4.audi.dk/priser/e-tron-gt-quattro/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -3584,14 +3584,14 @@
       "slug": "polestar-5-dual-motor",
       "status": "active",
       "indexable": true,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "origin": "existing",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-5-2026",
           "primary_url": "https://www.polestar.com/dk/polestar-5/specifications/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -4176,19 +4176,19 @@
       "status": "active",
       "origin": "automatic",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/a2-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/a2-e-tron/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 279990,
+      "price": 280990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4206,19 +4206,19 @@
       "status": "active",
       "origin": "automatic",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/a6-e-tron-2026",
           "primary_url": "https://ww4.audi.dk/priser/a6-avant-e-tron/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 534990,
+      "price": 535990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4236,19 +4236,19 @@
       "status": "active",
       "origin": "automatic",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/a6-sportback-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/a6-sportback-e-tron/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 519990,
+      "price": 520990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4266,19 +4266,19 @@
       "status": "active",
       "origin": "automatic",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/q4-sportback-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/q4-sportback-e-tron/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 380990,
+      "price": 381990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4297,19 +4297,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/q6-sportback-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/q6-sportback-e-tron/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 544990,
+      "price": 545990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4327,19 +4327,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/rs-e-tron-gt",
           "primary_url": "https://ww4.audi.dk/priser/rs-e-tron-gt/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 1377990,
+      "price": 1378990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4357,19 +4357,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/rs-e-tron-gt-performance",
           "primary_url": "https://ww4.audi.dk/priser/rs-e-tron-gt-performance/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 1537990,
+      "price": 1538990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4387,19 +4387,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/s-e-tron-gt",
           "primary_url": "https://ww4.audi.dk/priser/s-e-tron-gt/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 1117990,
+      "price": 1118990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4417,19 +4417,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/s6-avant-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/s6-avant-e-tron/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 954990,
+      "price": 955990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4447,19 +4447,19 @@
       "origin": "automatic",
       "discovered": "2026-10-26",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/audi/sq6-e-tron",
           "primary_url": "https://ww4.audi.dk/priser/sq6-e-tron/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 764990,
+      "price": 765990,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -4919,13 +4919,13 @@
       "origin": "automatic",
       "discovered": "2026-10-27",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/gac/aion-ut",
           "primary_url": "https://cdn.prod.website-files.com/6a731be76755cb3116adf7a4/6ab2de73b7dbe2cd54c4a415_GAC_UT_prisliste_DK_23.09.2026.pdf",
-          "source_date": "2026-10-09",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6019,13 +6019,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-4-2026",
           "primary_url": "https://www.polestar.com/dk/polestar-4-models/polestar-4-coupe/specifications/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6049,13 +6049,13 @@
       "origin": "automatic",
       "discovered": "2026-11-06",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/polestar/polestar-4-suv",
           "primary_url": "https://www.polestar.com/dk/polestar-4-models/polestar-4-suv/specifications/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6289,13 +6289,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/renault/renault-4-e-tech-2026",
           "primary_url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-renault-4-e-tech-electric.pdf",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6319,13 +6319,13 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/renault/renault-5-e-tech-2026",
           "primary_url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-renault-5-e-tech-electric.pdf",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6409,19 +6409,19 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/elroq-rs",
           "primary_url": "https://ww4.skoda.dk/prislister/elroq/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 403995,
+      "price": 390995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6439,19 +6439,19 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/enyaq-coupe-rs",
           "primary_url": "https://ww4.skoda.dk/prislister/enyaq-coupe/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 484995,
+      "price": 445995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6499,19 +6499,19 @@
       "origin": "automatic",
       "discovered": "2026-11-07",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/skoda/peaq",
           "primary_url": "https://ww4.skoda.dk/prislister/peaq/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 340095,
+      "price": 339995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -6649,13 +6649,13 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": false,
-      "modified": "2026-11-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id-tiguan",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/",
-          "source_date": "2026-10-14",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
@@ -6679,19 +6679,19 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": false,
-      "modified": "2026-12-08",
+      "modified": "2026-12-30",
       "provenance": {
         "price": {
           "label": "Bil-Portalen (bil-portalen.dk)",
           "url": "https://bil-portalen.dk/bil/volkswagen/id3-2026",
           "primary_url": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/",
-          "source_date": "2026-12-08",
+          "source_date": "2026-12-30",
           "license": "CC BY 4.0",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "kind": "licensed-feed"
         }
       },
-      "price": 249895,
+      "price": 249995,
       "battery": null,
       "range": null,
       "consumption": null,
@@ -7172,6 +7172,86 @@
         "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail|GT Limited SKY|EL 156 / 54 kWh"
       ],
       "price_note": "Vejledende pris. Udstyr og eventuelle kampagnevilkår fremgår af producentens prisliste."
+    },
+    {
+      "slug": "peugeot-e-3008-vision-el-210-df02b467",
+      "brand": "Peugeot",
+      "model": "E-3008 Vision EL 210",
+      "status": "active",
+      "origin": "automatic",
+      "discovered": "2026-12-30",
+      "indexable": true,
+      "modified": "2026-12-30",
+      "provenance": {
+        "price": {
+          "label": "Peugeot E-3008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-3008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/3008.html",
+          "source_date": "2026-12-30",
+          "kind": "retail-api"
+        },
+        "consumption": {
+          "label": "Peugeot E-3008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-3008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/3008.html",
+          "source_date": "2026-12-30",
+          "kind": "retail-api"
+        },
+        "range": {
+          "label": "Peugeot E-3008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-3008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/3008.html",
+          "source_date": "2026-12-30",
+          "kind": "retail-api"
+        },
+        "battery": {
+          "label": "Peugeot E-3008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-3008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/3008.html",
+          "source_date": "2026-12-30",
+          "kind": "retail-api"
+        }
+      },
+      "price": 269990,
+      "battery": 73.0,
+      "range": 525,
+      "consumption": 16.8,
+      "charging": null,
+      "model_family": "Peugeot E-3008",
+      "source_ids": [
+        "https://pricelists-api.cars4ever.eu/api/models/e-3008/retail|Vision|EL 210"
+      ],
+      "price_note": "Vejledende pris. Udstyr og eventuelle kampagnevilkår fremgår af producentens prisliste."
+    },
+    {
+      "slug": "leapmotor-c10-look-69-9-kwh-rwd-a91a4579",
+      "brand": "Leapmotor",
+      "model": "C10 Look 69,9 kWh RWD",
+      "status": "active",
+      "origin": "automatic",
+      "discovered": "2026-12-30",
+      "indexable": false,
+      "modified": "2026-12-30",
+      "provenance": {
+        "price": {
+          "label": "Bil-Portalen (bil-portalen.dk)",
+          "url": "https://bil-portalen.dk/bil/leapmotor/c10",
+          "primary_url": "https://prisliste.cars4ever.eu/price-lists/retail/Leapmotor_C10.pdf",
+          "source_date": "2026-12-30",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "kind": "licensed-feed"
+        }
+      },
+      "price": 259990,
+      "battery": null,
+      "range": null,
+      "consumption": null,
+      "charging": null,
+      "model_family": "Leapmotor C10",
+      "source_ids": [
+        "https://bil-portalen.dk/bil/leapmotor/c10|Look 69,9 kWh RWD"
+      ]
     }
   ]
 }

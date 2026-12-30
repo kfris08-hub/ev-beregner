@@ -7237,6 +7237,41 @@
       "shared_from": "peugeot-e-2008-e-2008-vision",
       "matched_family": "Peugeot E-2008",
       "caption": "Modelbillede. Udstyr, farve og fælge kan afvige fra den valgte variant."
+    },
+    "peugeot-e-3008-vision-el-210-df02b467": {
+      "label": "Peugeot E-3008 Vision EL 210",
+      "identity": "Peugeot E-3008",
+      "status": "verified",
+      "reviewed": true,
+      "file": "File:Peugeot e-3008 Automesse Ludwigsburg 2024 IMG 1360.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1360.jpg/1280px-Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1360.jpg",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Own work",
+      "attribution": "",
+      "description": "Peugeot e-3008 at Automesse Ludwigsburg 2024",
+      "original_width": 4557,
+      "original_height": 2777,
+      "checked_at": "2026-10-24",
+      "modifications": "Nedskaleret og konverteret til WebP; ingen beskæring.",
+      "src": "/assets/cars/peugeot-e-3008-e-3008-allure-deb2cce4f13d.webp",
+      "width": 1200,
+      "height": 731,
+      "bytes": 181986,
+      "sha256": "deb2cce4f13d851e2775b12253c919fe31f72adb1a169b1c2be746581beb2531",
+      "reviewed_at": "2026-10-24",
+      "shared_from": "peugeot-e-3008-e-3008-allure",
+      "matched_family": "Peugeot E-3008",
+      "caption": "Modelbillede. Udstyr, farve og fælge kan afvige fra den valgte variant."
+    },
+    "leapmotor-c10-look-69-9-kwh-rwd-a91a4579": {
+      "label": "Leapmotor C10 Look 69,9 kWh RWD",
+      "status": "missing",
+      "reviewed": false,
+      "reason": "Nyt modelnavn fra dokumenteret datakilde; intet kontrolleret foto tilgængeligt."
     }
   }
 }

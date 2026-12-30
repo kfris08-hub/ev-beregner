@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.evberegn.dk/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/</loc>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/byd-dolphin-surf-active/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/byd-dolphin-surf-active-7e8f137312d3.webp</image:loc>
     </image:image>
@@ -283,7 +283,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/suzuki-e-vitara-club-2wd/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/suzuki-e-vitara-club-2wd-3ef8f90ddf9b.webp</image:loc>
     </image:image>
@@ -591,7 +591,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/skoda-enyaq-60-selection/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/skoda-enyaq-60-selection-cf07a606cc0b.webp</image:loc>
     </image:image>
@@ -990,7 +990,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/polestar-2-long-range-single-motor-rwd/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/polestar-2-long-range-single-motor-rwd-7912c1426f20.webp</image:loc>
     </image:image>
@@ -1046,7 +1046,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/audi-q6-e-tron-e-tron-s-line-plus/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/audi-q6-e-tron-e-tron-s-line-plus-95d5444c327e.webp</image:loc>
     </image:image>
@@ -1158,7 +1158,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/polestar-3-rear-motor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/polestar-3-rear-motor-4bf79fca5cc7.webp</image:loc>
     </image:image>
@@ -1228,7 +1228,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/audi-e-tron-gt-quattro-pro/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/audi-e-tron-gt-quattro-pro-01f8235ea97f.webp</image:loc>
     </image:image>
@@ -1263,7 +1263,7 @@
   </url>
   <url>
     <loc>https://www.evberegn.dk/elbil/polestar-5-dual-motor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/polestar-5-dual-motor-946aaddfe7b2.webp</image:loc>
     </image:image>
@@ -1420,6 +1420,13 @@
     <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.evberegn.dk/elbil/peugeot-e-3008-vision-el-210-df02b467/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://www.evberegn.dk/assets/cars/peugeot-e-3008-e-3008-allure-deb2cce4f13d.webp</image:loc>
     </image:image>
   </url>
   <url>
