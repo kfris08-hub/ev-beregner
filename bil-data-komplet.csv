@@ -16,7 +16,7 @@ Renault;Renault 5 E-Tech Evolution 40 kWh;184990;40;312;14.9;80
 Kia;EV2 Standard Range Access;184999;42.2;312;14.7;101
 Nissan;Micra Electric 40 kWh;189900;40;316;15.2;80
 Cupra;Raval Base;189990;37;330;13.6;50
-Fiat;Grande Panda La Prima;169990;44;322;16.8;100
+Fiat;Grande Panda La Prima;174990;44;322;16.8;100
 Fiat;500 Electric 24 kWh;189990;24;180;13.0;50
 Volkswagen;ID. Polo Trend;209995;37;323;13.0;90
 Opel;Frontera Electric Edition;199990;44;305;18.2;100
@@ -108,7 +108,7 @@ XPENG;P7+ Long Range RWD;359995;92.2;710;15.1;446
 KGM;Musso EV Musso EV FWD;364995;80.6;420;21.5;120
 Volvo;EX30 Cross Country Twin Motor AWD Performance;365900;64;427;17.2;153
 Subaru;E-Outback Limited AWD;379900;74.7;500;17.5;150
-BMW;iX1 eDrive20 M Sport;369900;64.8;474;16.5;130
+BMW;iX1 eDrive20 M Sport;374900;64.8;474;16.5;130
 Honda;e:Ny1 Advance;369990;68.8;412;18.2;78
 Audi;Q4 e-tron 40 e-tron S line Edition;369990;63;411;17.0;165
 Volkswagen;ID.7 Pure;349995;59;388;15.5;165
@@ -152,7 +152,7 @@ Mercedes-Benz;EQE 350+;535554;96;690;16.0;170
 Hyundai;IONIQ 6 N AWD;539995;84;448;21.0;350
 Genesis;GV70 Electrified Advanced AWD;541100;84;455;21.0;240
 Volvo;EX60 P6 Plus RWD;544900;83;620;15.5;320
-BMW;i5 Touring eDrive40 M Sport;559900;81.2;560;17.5;205
+BMW;i5 Touring eDrive40 M Sport;569900;81.2;560;17.5;205
 Audi;e-tron 50;569900;64;340;22.0;120
 Genesis;GV60 Standard;579990;77.4;517;17.0;240
 BMW;iX3 (2025) 50 xDrive;599000;108.7;805;15.1;400
@@ -182,7 +182,7 @@ Polestar;5 Dual Motor;1150000;112;670;19.5;350
 Mercedes-Benz;EQS 580 4MATIC;1159000;118;650;21.0;200
 Alfa Romeo;Junior Speciale EL 156;249990;54.0;409;15.2;
 Alfa Romeo;Junior Veloce EL 280;324990;54.0;344;19.0;
-Peugeot;E-208 Style EL 136 / 50 kWh;169990;50.0;362;15.4;
+Peugeot;E-208 Style EL 136 / 50 kWh;189990;50.0;362;15.4;
 Peugeot;E-208 Allure EL 156 / 54 kWh;189990;54.0;432;14.1;
 Peugeot;E-208 GT EL 156 / 54 kWh;214990;54.0;400;14.4;
 Peugeot;E-208 GT Pack EL 156 / 54 kWh;219990;54.0;421;14.5;
@@ -190,7 +190,7 @@ Peugeot;E-208 Prestige EL 156 / 54 kWh;189990;54.0;432;14.1;
 Peugeot;E-208 GTi EL 281 / 54 kWh;299990;54.0;353;17.0;
 Peugeot;E-2008 GT EL 156 / 54 kWh;239990;54.0;401;15.4;
 Peugeot;E-2008 GT SKY EL 156 / 54 kWh;244990;54.0;403;15.9;
-Peugeot;E-2008 Style EL 136 / 50 kWh;199990;50.0;331;15.9;
+Peugeot;E-2008 Style EL 136 / 50 kWh;219990;50.0;331;15.9;
 Audi;A2 e-tron 125 kW;280990;;;;
 Audi;A6 Avant e-tron S line plus 210 kW (286 hk);535990;;;;
 Audi;A6 Sportback e-tron S line plus 210 kW (286 hk);520990;;;;
@@ -202,14 +202,14 @@ Audi;S e-tron GT Pro 435 kW (591 hk);1118990;;;;
 Audi;S6 Avant e-tron quattro 370 kW (503 hk);955990;;;;
 Audi;SQ6 e-tron quattro 360 kW (490 hk);765990;;;;
 BMW;i3 (Neue Klasse) i3 40 xDrive Active;449900;;;;
-BMW;i5 M60 xDrive Fully Charged;1039900;;;;
-BMW;i5 Sedan i5 eDrive40 M Sport;544900;;;;
-BMW;iX3 (Neue Klasse) iX3 40 Active;519900;;;;
+BMW;i5 M60 xDrive Fully Charged;1054900;;;;
+BMW;i5 Sedan i5 eDrive40 M Sport;554900;;;;
+BMW;iX3 (Neue Klasse) iX3 40 Active;529900;;;;
 BMW;iX4 40 xDrive M Sport;619900;;;;
 BMW;iX5 60 xDrive Active;899900;;;;
 Citroën;ë-Berlingo VTR Sport XL 136 EL (52 kWh, 7 sæder);309990;;;;
 Citroën;ë-SpaceTourer Business 75 kWh 136 EL (9 sæder);464990;;;;
-DS Automobiles;N°8 Pallas 74 kWh 230 (FWD);415000;;;;
+DS Automobiles;N°8 Pallas 74 kWh 230 (FWD);455000;;;;
 Kia;e-Soul 39,2 kWh (2019);;39.2;276;15.6;
 Kia;e-Soul 64 kWh (2019);;64;452;15.7;
 Exlantix;ET Advanced EL 313 hk RWD (74,7 kWh netto);399990;;;;
@@ -220,7 +220,7 @@ Hongqi;EHS7 Premium 344 hk 2WD (81,6 kWh);369990;;;;
 Hyundai;IONIQ 3 Standard Range 42,2 kWh 147 hk Select;199995;;;;
 JAC;E30X Green City 40 (41 kWh LFP);174995;;;;
 Kia;EV4 Fastback Prestige Long Range (81,4 kWh, FWD);329999;;;;
-Kia;EV6 GT Long Range Performance (84 kWh, AWD);474999;;;;
+Kia;EV6 GT Long Range Performance (84 kWh, AWD);479999;;;;
 Kia;EV9 GT Long Range Performance (99,8 kWh, AWD);799999;;;;
 Kia;EV9 GT-Line Long Range Performance (99,8 kWh, AWD);699999;;;;
 Kia;PV5 Passenger Access Standard Range (51,5 kWh, FWD);279999;;;;
