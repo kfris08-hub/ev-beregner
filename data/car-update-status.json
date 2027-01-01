@@ -1,36 +1,8 @@
 {
   "updated_models": [
-    "bmw-i3-neue-klasse-i3-40-xdrive-active-9d66072e",
-    "bmw-i5-m60-xdrive-fully-charged-483df0fb",
-    "bmw-i5-sedan-i5-edrive40-m-sport-83442f74",
-    "bmw-i5-touring-edrive40-m-sport",
-    "bmw-ix1-edrive20-m-sport",
-    "bmw-ix3-neue-klasse-ix3-40-active-1847e3b5",
-    "bmw-ix4-40-xdrive-m-sport-deee3322",
-    "bmw-ix5-60-xdrive-active-bdda0537",
-    "citroen-e-c3-aircross-you",
-    "citroen-e-c3-you",
-    "dacia-spring-journey-60-kw-27-5-kwh-lfp-c6850451",
-    "ds-automobiles-n8-pallas-74-kwh-230-fwd-d0cbfa89",
-    "fiat-grande-panda-la-prima",
-    "hyundai-inster-standard-range-essential",
-    "hyundai-ioniq-3-standard-range-42-2-kwh-147-hk-select-174c43ca",
-    "kia-ev2-standard-range-access",
-    "kia-ev3-standard-range-access",
-    "kia-ev4-standard-range-access",
-    "kia-ev6-gt-long-range-performance-84-kwh-awd-242cd29e",
-    "kia-ev9-gt-line-long-range-performance-99-8-kwh-awd-e053e919",
-    "mg-mg4-ev-ny-mg4-ev-premium-long-range-64-kwh-lfp-142b68af",
-    "opel-frontera-electric-edition",
     "peugeot-e-2008-style-el-136-50-kwh-ab81ad96",
     "peugeot-e-208-style-el-136-50-kwh-a5afbfc4",
-    "peugeot-e-3008-vision-el-210-df02b467",
-    "peugeot-e-5008-vision-el-210-770c7959",
-    "renault-twingo-e-tech-electric-evolution-27-5-kwh-80-hk-a172a18e",
-    "skoda-epiq-35-essence-85-kw-116-hk-2c5278ae",
-    "toyota-c-hr-active-fwd",
-    "toyota-urban-cruiser-active",
-    "volkswagen-id-polo-trend"
+    "peugeot-e-5008-vision-el-210-770c7959"
   ],
   "new_models": [],
   "unmatched_existing_variants": [
@@ -381,7 +353,7 @@
     }
   ],
   "quarantine": [],
-  "checked_at": "2026-12-31T11:32:11.268810+00:00",
+  "checked_at": "2027-01-01T11:48:29.986839+00:00",
   "sources": [
     {
       "id": "retail-Junior",

@@ -3724,16 +3724,14 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-12-31",
+      "modified": "2027-01-01",
       "provenance": {
         "price": {
-          "label": "Bil-Portalen (bil-portalen.dk)",
-          "url": "https://bil-portalen.dk/bil/peugeot/e-208",
-          "primary_url": "https://www.peugeot.dk/information/priser-specifikationer/e-208.html",
-          "source_date": "2026-12-30",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "kind": "licensed-feed"
+          "label": "Peugeot E-208 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-208/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/208.html",
+          "source_date": "2027-01-01",
+          "kind": "retail-api"
         },
         "consumption": {
           "label": "Peugeot E-208 · dansk prisliste",
@@ -3757,7 +3755,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 189990,
+      "price": 169990,
       "battery": 50.0,
       "range": 362,
       "consumption": 15.4,
@@ -4127,16 +4125,14 @@
       "status": "active",
       "origin": "automatic",
       "indexable": true,
-      "modified": "2026-12-31",
+      "modified": "2027-01-01",
       "provenance": {
         "price": {
-          "label": "Bil-Portalen (bil-portalen.dk)",
-          "url": "https://bil-portalen.dk/bil/peugeot/e-2008",
-          "primary_url": "https://www.peugeot.dk/information/priser-specifikationer/e-2008.html",
-          "source_date": "2026-12-30",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "kind": "licensed-feed"
+          "label": "Peugeot E-2008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-2008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/2008.html",
+          "source_date": "2027-01-01",
+          "kind": "retail-api"
         },
         "consumption": {
           "label": "Peugeot E-2008 · dansk prisliste",
@@ -4160,7 +4156,7 @@
           "kind": "retail-api"
         }
       },
-      "price": 219990,
+      "price": 199990,
       "battery": 50.0,
       "range": 331,
       "consumption": 15.9,
@@ -6904,16 +6900,14 @@
       "origin": "automatic",
       "discovered": "2026-11-08",
       "indexable": true,
-      "modified": "2026-12-31",
+      "modified": "2027-01-01",
       "provenance": {
         "price": {
-          "label": "Bil-Portalen (bil-portalen.dk)",
-          "url": "https://bil-portalen.dk/bil/peugeot/5008-2026",
-          "primary_url": "https://www.peugeot.dk/information/priser-specifikationer/e-5008.html",
-          "source_date": "2026-12-30",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "kind": "licensed-feed"
+          "label": "Peugeot E-5008 · dansk prisliste",
+          "url": "https://pricelists-api.cars4ever.eu/api/models/e-5008/retail",
+          "primary_url": "https://www.peugeot.dk/modeller/5008.html",
+          "source_date": "2027-01-01",
+          "kind": "retail-api"
         },
         "consumption": {
           "label": "Peugeot E-5008 · dansk prisliste",
