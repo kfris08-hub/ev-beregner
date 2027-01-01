@@ -1,11 +1,11 @@
 {
   "confirmed_snapshot": {
     "https://www.evberegn.dk/": {
-      "lastmod": "2026-12-31",
+      "lastmod": "2027-01-01",
       "images": []
     },
     "https://www.evberegn.dk/elbil/": {
-      "lastmod": "2026-12-31",
+      "lastmod": "2027-01-01",
       "images": []
     },
     "https://www.evberegn.dk/elbil/opel-rocks-electric-rocks-electric/": {
@@ -1107,7 +1107,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-208-style-el-136-50-kwh-a5afbfc4/": {
-      "lastmod": "2026-12-31",
+      "lastmod": "2027-01-01",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-208-e-208-vision-05c7d449106b.webp"
       ]
@@ -1155,7 +1155,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-2008-style-el-136-50-kwh-ab81ad96/": {
-      "lastmod": "2026-12-31",
+      "lastmod": "2027-01-01",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-e-2008-e-2008-vision-403058f873f6.webp"
       ]
@@ -1191,7 +1191,7 @@
       ]
     },
     "https://www.evberegn.dk/elbil/peugeot-e-5008-vision-el-210-770c7959/": {
-      "lastmod": "2026-12-31",
+      "lastmod": "2027-01-01",
       "images": [
         "https://www.evberegn.dk/assets/cars/peugeot-e-5008-e-5008-allure-34950359a4dd.webp"
       ]
@@ -1276,8 +1276,8 @@
     }
   },
   "last_submission": {
-    "checked_at": "2026-12-31T13:26:53.954095+00:00",
-    "submitted": 19,
+    "checked_at": "2027-01-01T13:55:51.451438+00:00",
+    "submitted": 5,
     "http_status": 200,
     "meaning": "Received, not a confirmation of indexing",
     "google_submission": false
